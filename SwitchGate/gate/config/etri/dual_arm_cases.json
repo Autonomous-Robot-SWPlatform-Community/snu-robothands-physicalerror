@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "description": "Actual ETRI URDF FK; explicit primitive/mesh-proxy collision experiment",
+  "robot": {},
+  "common": {},
+  "profiles": {
+    "dual_arm": {}
+  },
+  "cases": [
+    {
+      "name": "dual_arm_recorded_joint_goal",
+      "planning": {
+        "start_joint_positions": [
+          1.5698,
+          -1.5708,
+          1.5708,
+          -1.5676,
+          -0.0074,
+          0.0006,
+          -0.0007,
+          0.68,
+          0.7034,
+          -0.727,
+          1.1941,
+          -2.6621,
+          -1.4274,
+          1.5844
+        ],
+        "goal_joint_positions": [
+          1.5697,
+          -1.5708,
+          1.5708,
+          -1.5675,
+          -0.0074,
+          0.0006,
+          -0.0007,
+          0.0949,
+          1.3024,
+          -0.5869,
+          1.5133,
+          -1.4302,
+          -1.1529,
+          1.501
+        ],
+        "obstacles": [],
+        "seed": 41
+      }
+    }
+  ],
+  "model_source_sha256": "99f1156f2b2640eed46d5fa8afc6c626563a0b9da98686c6b10b8f3e9fdcc351",
+  "static_start_assumption": true,
+  "recorded_start_time_s": 0.0,
+  "recorded_goal_time_s": 6.116666986,
+  "environment_source": "empty configured fixture; actual scene unknown"
+}

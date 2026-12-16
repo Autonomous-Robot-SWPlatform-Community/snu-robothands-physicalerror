@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "description": "Actual ETRI URDF FK; explicit primitive/mesh-proxy collision experiment",
+  "robot": {},
+  "common": {},
+  "profiles": {
+    "right_hand": {}
+  },
+  "cases": [
+    {
+      "name": "right_hand_recorded_joint_goal",
+      "planning": {
+        "start_joint_positions": [
+          0.0001,
+          0.0011,
+          0.0009,
+          0.0007,
+          0.0,
+          0.0011,
+          0.0009,
+          0.0014,
+          0.0,
+          0.0012,
+          0.0012,
+          0.001,
+          0.263,
+          0.0002,
+          0.0007,
+          0.0006
+        ],
+        "goal_joint_positions": [
+          0.0002,
+          -0.0066,
+          -0.0064,
+          -0.0039,
+          0.0,
+          -0.0064,
+          -0.0053,
+          -0.0086,
+          0.0,
+          -0.0062,
+          -0.0032,
+          -0.0086,
+          0.263,
+          -0.0021,
+          -0.0028,
+          -0.0081
+        ],
+        "obstacles": [],
+        "seed": 41
+      }
+    },
+    {
+      "name": "right_hand_configured_flexion_fixture",
+      "planning": {
+        "start_joint_positions": [
+          0.0001,
+          0.0011,
+          0.0009,
+          0.0007,
+          0.0,
+          0.0011,
+          0.0009,
+          0.0014,
+          0.0,
+          0.0012,
+          0.0012,
+          0.001,
+          0.263,
+          0.0002,
+          0.0007,
+          0.0006
+        ],
+        "goal_joint_positions": [
+          -0.188,
+          0.34579997,
+          0.39089996999999993,
+          0.3264999700000001,
+          -0.188,
+          0.34579997,
+          0.39089996999999993,
+          0.3264999700000001,
+          -0.188,
+          0.34579997,
+          0.39089996999999993,
+          0.3264999700000001,
+          0.6029,
+          0.27539997,
+          0.36089999999999994,
+          0.40229996999999995
+        ],
+        "obstacles": [],
+        "seed": 43
+      }
+    }
+  ],
+  "model_source_sha256": "99f1156f2b2640eed46d5fa8afc6c626563a0b9da98686c6b10b8f3e9fdcc351",
+  "static_start_assumption": true,
+  "recorded_start_time_s": 0.0,
+  "recorded_goal_time_s": 6.116666986,
+  "environment_source": "empty configured fixture; actual scene unknown"
+}

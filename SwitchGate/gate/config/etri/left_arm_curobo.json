@@ -1,0 +1,1284 @@
+{
+  "curobo": {
+    "robot_config": {
+      "robot_cfg": {
+        "kinematics": {
+          "urdf_path": "etri_planning_proxy.urdf",
+          "asset_root_path": ".",
+          "base_link": "etri_dualarm_robot",
+          "ee_link": "left_tool_frame",
+          "link_names": [
+            "camera_bracket_link",
+            "etri_dualarm_robot",
+            "ewellix_lift_base_link",
+            "ewellix_lift_top2_link",
+            "ewellix_lift_top_link",
+            "kinova_base",
+            "left_base_link",
+            "left_bracelet_link",
+            "left_camera_color_frame",
+            "left_camera_depth_frame",
+            "left_camera_link",
+            "left_end_effector_link",
+            "left_forearm_link",
+            "left_half_arm_1_link",
+            "left_half_arm_2_link",
+            "left_hand_link_0",
+            "left_hand_link_1",
+            "left_hand_link_10",
+            "left_hand_link_11",
+            "left_hand_link_11_tip",
+            "left_hand_link_12",
+            "left_hand_link_13",
+            "left_hand_link_14",
+            "left_hand_link_15",
+            "left_hand_link_15_tip",
+            "left_hand_link_2",
+            "left_hand_link_3",
+            "left_hand_link_3_tip",
+            "left_hand_link_4",
+            "left_hand_link_5",
+            "left_hand_link_6",
+            "left_hand_link_7",
+            "left_hand_link_7_tip",
+            "left_hand_link_8",
+            "left_hand_link_9",
+            "left_hand_palm_link",
+            "left_hand_root",
+            "left_shoulder_link",
+            "left_spherical_wrist_1_link",
+            "left_spherical_wrist_2_link",
+            "left_tool_frame",
+            "lift_base_link",
+            "pan_horn_link",
+            "pan_motor_link",
+            "pan_struct_link",
+            "right_base_link",
+            "right_bracelet_link",
+            "right_camera_color_frame",
+            "right_camera_depth_frame",
+            "right_camera_link",
+            "right_end_effector_link",
+            "right_forearm_link",
+            "right_half_arm_1_link",
+            "right_half_arm_2_link",
+            "right_hand_link_0",
+            "right_hand_link_1",
+            "right_hand_link_10",
+            "right_hand_link_11",
+            "right_hand_link_11_tip",
+            "right_hand_link_12",
+            "right_hand_link_13",
+            "right_hand_link_14",
+            "right_hand_link_15",
+            "right_hand_link_15_tip",
+            "right_hand_link_2",
+            "right_hand_link_3",
+            "right_hand_link_3_tip",
+            "right_hand_link_4",
+            "right_hand_link_5",
+            "right_hand_link_6",
+            "right_hand_link_7",
+            "right_hand_link_7_tip",
+            "right_hand_link_8",
+            "right_hand_link_9",
+            "right_hand_palm_link",
+            "right_hand_root",
+            "right_shoulder_link",
+            "right_spherical_wrist_1_link",
+            "right_spherical_wrist_2_link",
+            "right_tool_frame",
+            "tilt_horn_link",
+            "world"
+          ],
+          "collision_link_names": [
+            "camera_bracket_link",
+            "ewellix_lift_base_link",
+            "ewellix_lift_top2_link",
+            "ewellix_lift_top_link",
+            "kinova_base",
+            "left_base_link",
+            "left_bracelet_link",
+            "left_forearm_link",
+            "left_half_arm_1_link",
+            "left_half_arm_2_link",
+            "left_hand_link_0",
+            "left_hand_link_1",
+            "left_hand_link_10",
+            "left_hand_link_11",
+            "left_hand_link_11_tip",
+            "left_hand_link_12",
+            "left_hand_link_13",
+            "left_hand_link_14",
+            "left_hand_link_15",
+            "left_hand_link_15_tip",
+            "left_hand_link_2",
+            "left_hand_link_3",
+            "left_hand_link_3_tip",
+            "left_hand_link_4",
+            "left_hand_link_5",
+            "left_hand_link_6",
+            "left_hand_link_7",
+            "left_hand_link_7_tip",
+            "left_hand_link_8",
+            "left_hand_link_9",
+            "left_hand_palm_link",
+            "left_shoulder_link",
+            "left_spherical_wrist_1_link",
+            "left_spherical_wrist_2_link",
+            "left_tool_frame",
+            "lift_base_link",
+            "pan_horn_link",
+            "pan_motor_link",
+            "pan_struct_link",
+            "right_base_link",
+            "right_bracelet_link",
+            "right_forearm_link",
+            "right_half_arm_1_link",
+            "right_half_arm_2_link",
+            "right_hand_link_0",
+            "right_hand_link_1",
+            "right_hand_link_10",
+            "right_hand_link_11",
+            "right_hand_link_11_tip",
+            "right_hand_link_12",
+            "right_hand_link_13",
+            "right_hand_link_14",
+            "right_hand_link_15",
+            "right_hand_link_15_tip",
+            "right_hand_link_2",
+            "right_hand_link_3",
+            "right_hand_link_3_tip",
+            "right_hand_link_4",
+            "right_hand_link_5",
+            "right_hand_link_6",
+            "right_hand_link_7",
+            "right_hand_link_7_tip",
+            "right_hand_link_8",
+            "right_hand_link_9",
+            "right_hand_palm_link",
+            "right_shoulder_link",
+            "right_spherical_wrist_1_link",
+            "right_spherical_wrist_2_link",
+            "right_tool_frame",
+            "tilt_horn_link"
+          ],
+          "collision_spheres": {
+            "camera_bracket_link": [
+              {
+                "center": [
+                  0.0024999991837684624,
+                  -4.514554884507854e-06,
+                  0.031999450062926316
+                ],
+                "radius": 0.04226990928456823
+              }
+            ],
+            "ewellix_lift_base_link": [
+              {
+                "center": [
+                  0.0,
+                  -0.06145000085234642,
+                  0.26930001378059387
+                ],
+                "radius": 0.3295278455254312
+              }
+            ],
+            "ewellix_lift_top2_link": [
+              {
+                "center": [
+                  0.26650002595787814,
+                  -1.8301694696856867e-10,
+                  -1.8301694002948948e-10
+                ],
+                "radius": 0.28641363561439376
+              }
+            ],
+            "ewellix_lift_top_link": [
+              {
+                "center": [
+                  0.2853000014177765,
+                  1.8176827271900844e-08,
+                  1.817682721638991e-08
+                ],
+                "radius": 0.27325183272560294
+              }
+            ],
+            "kinova_base": [
+              {
+                "center": [
+                  0.0,
+                  0.00023342669010162354,
+                  0.16249999480000787
+                ],
+                "radius": 0.19405218037879723
+              }
+            ],
+            "left_base_link": [
+              {
+                "center": [
+                  0.00019369274377822876,
+                  7.836706936359406e-05,
+                  0.08542499692793938
+                ],
+                "radius": 0.1075143705524298
+              }
+            ],
+            "left_bracelet_link": [
+              {
+                "center": [
+                  -0.033462495810785114,
+                  -0.018585434572252278,
+                  -1.5633266030307885e-09
+                ],
+                "radius": 0.07857801007874714
+              }
+            ],
+            "left_forearm_link": [
+              {
+                "center": [
+                  -0.013647808852299272,
+                  -0.08745000116298747,
+                  -4.192596305085172e-10
+                ],
+                "radius": 0.14735535135755884
+              }
+            ],
+            "left_half_arm_1_link": [
+              {
+                "center": [
+                  -0.007876857476368038,
+                  -0.08940000549493403,
+                  -8.417227231232822e-10
+                ],
+                "radius": 0.15068342986781189
+              }
+            ],
+            "left_half_arm_2_link": [
+              {
+                "center": [
+                  -0.12937500303290786,
+                  -0.0015020757738832893,
+                  -5.929612886566823e-09
+                ],
+                "radius": 0.1431828052448136
+              }
+            ],
+            "left_hand_link_0": [
+              {
+                "center": [
+                  -0.0082,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.018770788475714065
+              }
+            ],
+            "left_hand_link_1": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.027
+                ],
+                "radius": 0.031844976055886744
+              }
+            ],
+            "left_hand_link_10": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.0192
+                ],
+                "radius": 0.02556838868603182
+              }
+            ],
+            "left_hand_link_11": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.01335
+                ],
+                "radius": 0.021524985481992782
+              }
+            ],
+            "left_hand_link_11_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  1e-07
+                ],
+                "radius": 0.012
+              }
+            ],
+            "left_hand_link_12": [
+              {
+                "center": [
+                  -0.0179,
+                  0.009,
+                  0.0145
+                ],
+                "radius": 0.03357041107880569
+              }
+            ],
+            "left_hand_link_13": [
+              {
+                "center": [
+                  -0.00885,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.01906370897805566
+              }
+            ],
+            "left_hand_link_14": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0257
+                ],
+                "radius": 0.030750487801008947
+              }
+            ],
+            "left_hand_link_15": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.02115
+                ],
+                "radius": 0.027063351603229042
+              }
+            ],
+            "left_hand_link_15_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.012
+              }
+            ],
+            "left_hand_link_2": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.0192
+                ],
+                "radius": 0.02556838868603182
+              }
+            ],
+            "left_hand_link_3": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.01335
+                ],
+                "radius": 0.021524985481992782
+              }
+            ],
+            "left_hand_link_3_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  1e-07
+                ],
+                "radius": 0.012
+              }
+            ],
+            "left_hand_link_4": [
+              {
+                "center": [
+                  -0.0082,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.018770788475714065
+              }
+            ],
+            "left_hand_link_5": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.027
+                ],
+                "radius": 0.031844976055886744
+              }
+            ],
+            "left_hand_link_6": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0192
+                ],
+                "radius": 0.02556838868603182
+              }
+            ],
+            "left_hand_link_7": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.0133501
+                ],
+                "radius": 0.021524985481992782
+              }
+            ],
+            "left_hand_link_7_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.012
+              }
+            ],
+            "left_hand_link_8": [
+              {
+                "center": [
+                  -0.0082,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.018770788475714065
+              }
+            ],
+            "left_hand_link_9": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.027
+                ],
+                "radius": 0.031844976055886744
+              }
+            ],
+            "left_hand_palm_link": [
+              {
+                "center": [
+                  -0.0093,
+                  0.0,
+                  -0.0474999
+                ],
+                "radius": 0.07658106815656204
+              }
+            ],
+            "left_shoulder_link": [
+              {
+                "center": [
+                  -0.08837500458655131,
+                  -0.001297240407091676,
+                  2.830565522000258e-09
+                ],
+                "radius": 0.10857027336356169
+              }
+            ],
+            "left_spherical_wrist_1_link": [
+              {
+                "center": [
+                  -0.0717518388467218,
+                  -0.009023241563869355,
+                  -8.109020747463278e-07
+                ],
+                "radius": 0.08921214402388719
+              }
+            ],
+            "left_spherical_wrist_2_link": [
+              {
+                "center": [
+                  -0.009251077628811636,
+                  -0.04166089421025068,
+                  1.428251410130007e-10
+                ],
+                "radius": 0.09516611073055997
+              }
+            ],
+            "left_tool_frame": [
+              {
+                "center": [
+                  -0.00635,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.036667424234598206
+              }
+            ],
+            "lift_base_link": [
+              {
+                "center": [
+                  -0.059812381863594055,
+                  0.0,
+                  -0.00835157185792923
+                ],
+                "radius": 0.650593757895944
+              }
+            ],
+            "pan_horn_link": [
+              {
+                "center": [
+                  0.01625000278696157,
+                  7.881276606500344e-09,
+                  1.0151679993843534e-05
+                ],
+                "radius": 0.028227869496188707
+              }
+            ],
+            "pan_motor_link": [
+              {
+                "center": [
+                  -9.554326453921747e-06,
+                  0.011999996300759475,
+                  0.022199999541044235
+                ],
+                "radius": 0.034540774014688164
+              }
+            ],
+            "pan_struct_link": [
+              {
+                "center": [
+                  0.04179998308955039,
+                  0.0,
+                  -0.0015000002458691608
+                ],
+                "radius": 0.06723510585956183
+              }
+            ],
+            "right_base_link": [
+              {
+                "center": [
+                  0.00019369274377822876,
+                  7.836706936359406e-05,
+                  0.08542499692793938
+                ],
+                "radius": 0.1075143705524298
+              }
+            ],
+            "right_bracelet_link": [
+              {
+                "center": [
+                  -0.03344965792209892,
+                  -0.018565022980023663,
+                  -1.5642664193022328e-09
+                ],
+                "radius": 0.07859169370640617
+              }
+            ],
+            "right_forearm_link": [
+              {
+                "center": [
+                  -0.013641754465521745,
+                  -0.08746285842238737,
+                  -4.1970283558014004e-10
+                ],
+                "radius": 0.14738303583300355
+              }
+            ],
+            "right_half_arm_1_link": [
+              {
+                "center": [
+                  -0.007876257982714107,
+                  -0.08940262398572114,
+                  -8.417666021793559e-10
+                ],
+                "radius": 0.15068773971663219
+              }
+            ],
+            "right_half_arm_2_link": [
+              {
+                "center": [
+                  -0.12937340928174315,
+                  -0.0015034702134223675,
+                  -5.929729484268311e-09
+                ],
+                "radius": 0.14318209687454214
+              }
+            ],
+            "right_hand_link_0": [
+              {
+                "center": [
+                  0.0082,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.018770788475714065
+              }
+            ],
+            "right_hand_link_1": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.027
+                ],
+                "radius": 0.031844976055886744
+              }
+            ],
+            "right_hand_link_10": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.0192
+                ],
+                "radius": 0.02556838868603182
+              }
+            ],
+            "right_hand_link_11": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.01335
+                ],
+                "radius": 0.021524985481992782
+              }
+            ],
+            "right_hand_link_11_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  1e-07
+                ],
+                "radius": 0.012
+              }
+            ],
+            "right_hand_link_12": [
+              {
+                "center": [
+                  0.0179,
+                  0.009,
+                  -0.0145
+                ],
+                "radius": 0.03357041107880569
+              }
+            ],
+            "right_hand_link_13": [
+              {
+                "center": [
+                  0.00885,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.01906370897805566
+              }
+            ],
+            "right_hand_link_14": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0257
+                ],
+                "radius": 0.030750487801008947
+              }
+            ],
+            "right_hand_link_15": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.02115
+                ],
+                "radius": 0.027063351603229042
+              }
+            ],
+            "right_hand_link_15_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.012
+              }
+            ],
+            "right_hand_link_2": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.0192
+                ],
+                "radius": 0.02556838868603182
+              }
+            ],
+            "right_hand_link_3": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.01335
+                ],
+                "radius": 0.021524985481992782
+              }
+            ],
+            "right_hand_link_3_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  1e-07
+                ],
+                "radius": 0.012
+              }
+            ],
+            "right_hand_link_4": [
+              {
+                "center": [
+                  0.0082,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.018770788475714065
+              }
+            ],
+            "right_hand_link_5": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.027
+                ],
+                "radius": 0.031844976055886744
+              }
+            ],
+            "right_hand_link_6": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0192
+                ],
+                "radius": 0.02556838868603182
+              }
+            ],
+            "right_hand_link_7": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.0133501
+                ],
+                "radius": 0.021524985481992782
+              }
+            ],
+            "right_hand_link_7_tip": [
+              {
+                "center": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.012
+              }
+            ],
+            "right_hand_link_8": [
+              {
+                "center": [
+                  0.0082,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.018770788475714065
+              }
+            ],
+            "right_hand_link_9": [
+              {
+                "center": [
+                  0.0,
+                  -0.0,
+                  0.027
+                ],
+                "radius": 0.031844976055886744
+              }
+            ],
+            "right_hand_palm_link": [
+              {
+                "center": [
+                  -0.0093,
+                  0.0,
+                  -0.0474999
+                ],
+                "radius": 0.07658106815656204
+              }
+            ],
+            "right_shoulder_link": [
+              {
+                "center": [
+                  -0.08837500401710306,
+                  -0.0012972417465621426,
+                  2.83056548031374e-09
+                ],
+                "radius": 0.10857026839920554
+              }
+            ],
+            "right_spherical_wrist_1_link": [
+              {
+                "center": [
+                  -0.07174189843718058,
+                  -0.009030775844685738,
+                  -8.109028024234924e-07
+                ],
+                "radius": 0.0892116817614053
+              }
+            ],
+            "right_spherical_wrist_2_link": [
+              {
+                "center": [
+                  -0.009240005576807462,
+                  -0.04167749205626775,
+                  1.4201461030037272e-10
+                ],
+                "radius": 0.0951912900343357
+              }
+            ],
+            "right_tool_frame": [
+              {
+                "center": [
+                  -0.00635,
+                  0.0,
+                  0.0
+                ],
+                "radius": 0.036667424234598206
+              }
+            ],
+            "tilt_horn_link": [
+              {
+                "center": [
+                  -0.022199996721139502,
+                  -1.3058519177417115e-05,
+                  0.01299999354678031
+                ],
+                "radius": 0.034540774370950766
+              }
+            ]
+          },
+          "collision_sphere_buffer": 0.0,
+          "self_collision_buffer": {},
+          "self_collision_ignore": {},
+          "load_meshes": false,
+          "use_usd_kinematics": false,
+          "lock_joints": {
+            "ewellix_lift_top_joint": 0.2994,
+            "ewellix_lift_top2_joint": 0.15,
+            "right_joint_1": 0.68,
+            "right_joint_2": 0.7034,
+            "right_joint_3": -0.727,
+            "right_joint_4": 1.1941,
+            "right_joint_5": -2.6621,
+            "right_joint_6": -1.4274,
+            "right_joint_7": 1.5844,
+            "left_hand_joint_0": 0.0001,
+            "left_hand_joint_1": 0.0,
+            "left_hand_joint_2": 0.0001,
+            "left_hand_joint_3": 0.0,
+            "left_hand_joint_4": 0.0,
+            "left_hand_joint_5": 0.0,
+            "left_hand_joint_6": 0.0,
+            "left_hand_joint_7": 0.0,
+            "left_hand_joint_8": 0.0,
+            "left_hand_joint_9": 0.0,
+            "left_hand_joint_10": 0.0,
+            "left_hand_joint_11": 0.0,
+            "left_hand_joint_12": 0.263,
+            "left_hand_joint_13": 0.0,
+            "left_hand_joint_14": 0.0,
+            "left_hand_joint_15": 0.0,
+            "right_hand_joint_0": 0.0001,
+            "right_hand_joint_1": 0.0011,
+            "right_hand_joint_2": 0.0009,
+            "right_hand_joint_3": 0.0007,
+            "right_hand_joint_4": 0.0,
+            "right_hand_joint_5": 0.0011,
+            "right_hand_joint_6": 0.0009,
+            "right_hand_joint_7": 0.0014,
+            "right_hand_joint_8": 0.0,
+            "right_hand_joint_9": 0.0012,
+            "right_hand_joint_10": 0.0012,
+            "right_hand_joint_11": 0.001,
+            "right_hand_joint_12": 0.263,
+            "right_hand_joint_13": 0.0002,
+            "right_hand_joint_14": 0.0007,
+            "right_hand_joint_15": 0.0006,
+            "pan_joint": 0.0,
+            "tilt_joint": 1.0558
+          },
+          "cspace": {
+            "joint_names": [
+              "ewellix_lift_top_joint",
+              "ewellix_lift_top2_joint",
+              "left_joint_1",
+              "left_joint_2",
+              "left_joint_3",
+              "left_joint_4",
+              "left_joint_5",
+              "left_joint_6",
+              "left_joint_7",
+              "right_joint_1",
+              "right_joint_2",
+              "right_joint_3",
+              "right_joint_4",
+              "right_joint_5",
+              "right_joint_6",
+              "right_joint_7",
+              "left_hand_joint_0",
+              "left_hand_joint_1",
+              "left_hand_joint_2",
+              "left_hand_joint_3",
+              "left_hand_joint_4",
+              "left_hand_joint_5",
+              "left_hand_joint_6",
+              "left_hand_joint_7",
+              "left_hand_joint_8",
+              "left_hand_joint_9",
+              "left_hand_joint_10",
+              "left_hand_joint_11",
+              "left_hand_joint_12",
+              "left_hand_joint_13",
+              "left_hand_joint_14",
+              "left_hand_joint_15",
+              "right_hand_joint_0",
+              "right_hand_joint_1",
+              "right_hand_joint_2",
+              "right_hand_joint_3",
+              "right_hand_joint_4",
+              "right_hand_joint_5",
+              "right_hand_joint_6",
+              "right_hand_joint_7",
+              "right_hand_joint_8",
+              "right_hand_joint_9",
+              "right_hand_joint_10",
+              "right_hand_joint_11",
+              "right_hand_joint_12",
+              "right_hand_joint_13",
+              "right_hand_joint_14",
+              "right_hand_joint_15",
+              "pan_joint",
+              "tilt_joint"
+            ],
+            "retract_config": [
+              0.2994,
+              0.15,
+              1.5698,
+              -1.5708,
+              1.5708,
+              -1.5676,
+              -0.0074,
+              0.0006,
+              -0.0007,
+              0.68,
+              0.7034,
+              -0.727,
+              1.1941,
+              -2.6621,
+              -1.4274,
+              1.5844,
+              0.0001,
+              0.0,
+              0.0001,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.263,
+              0.0,
+              0.0,
+              0.0,
+              0.0001,
+              0.0011,
+              0.0009,
+              0.0007,
+              0.0,
+              0.0011,
+              0.0009,
+              0.0014,
+              0.0,
+              0.0012,
+              0.0012,
+              0.001,
+              0.263,
+              0.0002,
+              0.0007,
+              0.0006,
+              0.0,
+              1.0558
+            ],
+            "null_space_weight": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "cspace_distance_weight": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "max_acceleration": [
+              0.2,
+              0.2,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0,
+              2.0
+            ],
+            "max_jerk": [
+              1.0,
+              1.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            "position_limit_clip": 0.0
+          }
+        }
+      }
+    },
+    "gpu_id": 0,
+    "interpolation_dt_s": 0.02,
+    "interpolation_steps": 20000,
+    "trajopt_tsteps": 32,
+    "num_ik_seeds": 32,
+    "num_graph_seeds": 4,
+    "num_trajopt_seeds": 4,
+    "use_cuda_graph": true,
+    "max_attempts": 5,
+    "timeout_s": 15.0,
+    "max_obstacles": 64,
+    "world": {},
+    "self_collision_check": false,
+    "self_collision_opt": false,
+    "model_metadata": {
+      "robot_name": "etri_dualarm_robot",
+      "group": "left_arm",
+      "source_urdf_sha256": "99f1156f2b2640eed46d5fa8afc6c626563a0b9da98686c6b10b8f3e9fdcc351",
+      "robot_model_is_synthetic": false,
+      "collision_model_is_approximate": true,
+      "repository_source_inspected": true,
+      "trained_checkpoint_verified": false,
+      "missing_collision_mesh_proxy_count": 0,
+      "collision_mesh_enclosing_bounds_count": 26,
+      "self_collision_checked": false,
+      "experimental_limits": true,
+      "derived_urdf_effort_source": "USD authored drive maxForce, not a verified hardware limit",
+      "max_jerk_source": "experimental 50rad/s^3 or 1m/s^3, not hardware specification",
+      "active_joint_names": [
+        "left_joint_1",
+        "left_joint_2",
+        "left_joint_3",
+        "left_joint_4",
+        "left_joint_5",
+        "left_joint_6",
+        "left_joint_7"
+      ],
+      "joint_position_units": [
+        "rad",
+        "rad",
+        "rad",
+        "rad",
+        "rad",
+        "rad",
+        "rad"
+      ]
+    }
+  }
+}
