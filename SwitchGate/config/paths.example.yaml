@@ -1,0 +1,26 @@
+# SwitchGate 경로 설정 예시. 이 파일을 config/paths.yaml 로 복사해 값을 고쳐 쓴다 (paths.yaml 은 기계별 파일이라 커밋하지 않음).
+# 다른 위치의 파일을 쓰려면 SWITCHGATE_PATHS=<파일> 로 지정. 각 키는 환경변수 SG_<키 대문자> 로 덮어쓸 수 있음.
+# 형식: 한 줄에 "키: 값". 값의 ~ 와 $VAR 는 읽을 때 펼친다.
+
+# Isaac Sim 설치 폴더 (isaac-sim.sh 가 있는 곳)
+isaac_sim_dir: /path/to/isaacsim/4.5.0
+# gate 패키지를 빌드한 colcon 워크스페이스 (src/resource_admission_gate → SwitchGate/gate)
+gate_ws: /path/to/gate_ws
+# ACT 저장소 (.venv 와 act-plus-plus 가 있는 곳, runner/act 의 파일을 덮어쓴 판)
+act_repo: /path/to/etri-robot-hands
+# ACT 체크포인트 폴더
+act_ckpt_dir: /path/to/ckpt_1028_outer2
+# 시작 자세를 읽는 ACT 데이터셋 폴더 (episode_0.hdf5)
+act_dataset_dir: /path/to/act_dataset_1028_outer2
+# Isaac 씬: 실험에 쓴 v2 씬, 배율 씬(v2_vel<F>x.usda)이 있는 폴더, 씬을 만들 때 쓴 원본 씬
+scene_usd: /path/to/scene/etri_dualarm_rors2_ctr_can_camoff_v2.usda
+scene_dir: /path/to/scene
+scene_src_usd: /path/to/etri_dualarm_rors2_ctr_can.usd
+# Isaac 에서 씬을 여는 스크립트 (viewport_off_boot.py 가 그대로 실행)
+open_usd_script: /path/to/open_usd.py
+# 실험 결과 폴더 (run 결과, 그림 데이터)
+results_dir: /path/to/experiments
+# 로그 폴더 (relay·노이즈·Isaac·gate 로그)
+log_dir: /path/to/logs
+# se_summary.py 의 PATH 문턱 파라미터 (없으면 기본 문턱 0.5997 rad)
+se_v_params: /path/to/se_v_params_v3.json
