@@ -1,0 +1,23 @@
+resource_admission_gate:
+  ros__parameters:
+    # Every parameter below is read-only after startup; restart to change.
+    backend: mock                 # mock, torch_cuda, trajectory_cpu, curobo, or act_inference
+    trajectory_config_file: ""    # Startup JSON planner/robot profile; empty selects planner defaults.
+    decision_mode: external        # bypass is an explicit test-only override
+    gpu_id: 0
+    allow_tf32: false
+    mock_iteration_ms: 1.0
+    normal_queue_limit: 100
+    backup_queue_limit: 10
+    history_limit: 1000            # completed/cancelled job-ID dedup retention
+    decision_limit: 1000
+    cancelled_session_limit: 1000  # late-arrival cancellation tombstone retention
+    event_queue_limit: 2000        # overflow counted in state.events_dropped
+    max_matrix_size: 4096
+    max_iterations: 10000
+    max_warmup_iterations: 100
+    max_decision_validity_ms: 60000.0
+    decision_future_tolerance_ms: 100.0
+    state_publish_period_ms: 100.0 # steady clock; ignores ROS simulated time
+    max_message_bytes: 65536
+    max_result_details_bytes: 65536 # Bounded summary only; full trajectories stay in executor artifacts.
