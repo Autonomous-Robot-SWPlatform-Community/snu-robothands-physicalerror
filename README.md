@@ -14,7 +14,8 @@ They are intended to be used together to compare the theoretical skeleton from c
 ```text
 .
 ├── MakeSkel/       # Skeleton generation & visualization from URDF + commands
-└── DetectJoints/   # YOLOv8-based joint detection from images
+├── DetectJoints/   # YOLOv8-based joint detection from images
+└── SwitchGate/     # Fault switching relay + GPU job admission gate experiments (see SwitchGate/README.md)
 ```
 
 ---
