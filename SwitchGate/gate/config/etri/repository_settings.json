@@ -1,0 +1,930 @@
+{
+  "schema_version": 1,
+  "source_root": "etri-robot-hands-main/etri-robot-hands-main",
+  "source_kind": "unpacked_local_repository",
+  "checkpoint_verified": false,
+  "source_code_executed": false,
+  "topics": {
+    "sim": {
+      "mode": "sim",
+      "image": "/head_camera/color/image_raw",
+      "state": "/joint_states_isaac",
+      "action": "/joint_command_isaac",
+      "action_names": [
+        "ewellix_lift_top_joint",
+        "ewellix_lift_top2_joint",
+        "pan_joint",
+        "tilt_joint",
+        "left_joint_1",
+        "left_joint_2",
+        "left_joint_3",
+        "left_joint_4",
+        "left_joint_5",
+        "left_joint_6",
+        "left_joint_7",
+        "right_joint_1",
+        "right_joint_2",
+        "right_joint_3",
+        "right_joint_4",
+        "right_joint_5",
+        "right_joint_6",
+        "right_joint_7",
+        "left_hand_joint_0",
+        "left_hand_joint_1",
+        "left_hand_joint_2",
+        "left_hand_joint_3",
+        "left_hand_joint_4",
+        "left_hand_joint_5",
+        "left_hand_joint_6",
+        "left_hand_joint_7",
+        "left_hand_joint_8",
+        "left_hand_joint_9",
+        "left_hand_joint_10",
+        "left_hand_joint_11",
+        "left_hand_joint_12",
+        "left_hand_joint_13",
+        "left_hand_joint_14",
+        "left_hand_joint_15",
+        "right_hand_joint_0",
+        "right_hand_joint_1",
+        "right_hand_joint_2",
+        "right_hand_joint_3",
+        "right_hand_joint_4",
+        "right_hand_joint_5",
+        "right_hand_joint_6",
+        "right_hand_joint_7",
+        "right_hand_joint_8",
+        "right_hand_joint_9",
+        "right_hand_joint_10",
+        "right_hand_joint_11",
+        "right_hand_joint_12",
+        "right_hand_joint_13",
+        "right_hand_joint_14",
+        "right_hand_joint_15"
+      ],
+      "action_joint_count": 50
+    },
+    "real": {
+      "mode": "real",
+      "image": "/head_camera/D455/color/image_raw",
+      "state": "/joint_states",
+      "action": "/joint_command",
+      "action_names": [
+        "liftkit_extension",
+        "head_pan_joint",
+        "head_tilt_joint",
+        "left_arm_joint_1",
+        "left_arm_joint_2",
+        "left_arm_joint_3",
+        "left_arm_joint_4",
+        "left_arm_joint_5",
+        "left_arm_joint_6",
+        "left_arm_joint_7",
+        "right_arm_joint_1",
+        "right_arm_joint_2",
+        "right_arm_joint_3",
+        "right_arm_joint_4",
+        "right_arm_joint_5",
+        "right_arm_joint_6",
+        "right_arm_joint_7",
+        "left_hand_joint_0",
+        "left_hand_joint_1",
+        "left_hand_joint_2",
+        "left_hand_joint_3",
+        "left_hand_joint_4",
+        "left_hand_joint_5",
+        "left_hand_joint_6",
+        "left_hand_joint_7",
+        "left_hand_joint_8",
+        "left_hand_joint_9",
+        "left_hand_joint_10",
+        "left_hand_joint_11",
+        "left_hand_joint_12",
+        "left_hand_joint_13",
+        "left_hand_joint_14",
+        "left_hand_joint_15",
+        "right_hand_joint_0",
+        "right_hand_joint_1",
+        "right_hand_joint_2",
+        "right_hand_joint_3",
+        "right_hand_joint_4",
+        "right_hand_joint_5",
+        "right_hand_joint_6",
+        "right_hand_joint_7",
+        "right_hand_joint_8",
+        "right_hand_joint_9",
+        "right_hand_joint_10",
+        "right_hand_joint_11",
+        "right_hand_joint_12",
+        "right_hand_joint_13",
+        "right_hand_joint_14",
+        "right_hand_joint_15"
+      ],
+      "action_joint_count": 49
+    }
+  },
+  "ik": {
+    "implementation": "pinocchio_damped_least_squares_nullspace",
+    "selected_solver_module": "teleop.etri_arm_retargeting.kinova_arm_ik_solver.kinova_gen3_dual_arm_ik",
+    "selected_solver_file": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+    "parameters": {
+      "eps": 0.001,
+      "IT_MAX": 30,
+      "DT": 0.05,
+      "damp": 1e-12
+    },
+    "joint_lower_limits_rad": [
+      -6.283185307179586,
+      -2.41,
+      -3.15,
+      -2.66,
+      -6.283185307179586,
+      -2.23,
+      -6.283185307179586
+    ],
+    "joint_upper_limits_rad": [
+      6.283185307179586,
+      2.41,
+      3.15,
+      2.66,
+      6.283185307179586,
+      2.23,
+      6.283185307179586
+    ],
+    "model_urdf_reference": "etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+    "model_urdf_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+    "bounds_kind": "active_teleoperation_software_clipping_not_hardware_certification",
+    "gpu_planner_in_selected_path": false,
+    "robot_arm_length_m": 0.85,
+    "human_arm_length_m": 0.7,
+    "vr_position_scale": 1.2142857142857144,
+    "shoulder_offset_m": 0.045,
+    "neck_offset_m": 0.0
+  },
+  "control": {
+    "teleop": {
+      "rate_hz": 30,
+      "available_list": [
+        "position",
+        "velocity"
+      ],
+      "mode": "position",
+      "p_gain": 0.8,
+      "d_gain": 0.05,
+      "frequency_kind": "configured_loop_target_not_measured_rate"
+    },
+    "real_arm": {
+      "left": {
+        "p_gain": 2.5,
+        "d_gain": 0.01,
+        "max_velocity_deg_s": 50.0,
+        "initial_target_deg": [
+          90.0,
+          -90.0,
+          90.0,
+          -90.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "period_s": 0.05,
+        "rate_hz": 20.0,
+        "max_velocity_rad_s": 0.8726646259971648,
+        "source_role": "real_arm_PD_command_cap_not_complete_planner_dynamics"
+      },
+      "right": {
+        "p_gain": 2.5,
+        "d_gain": 0.01,
+        "max_velocity_deg_s": 50.0,
+        "initial_target_deg": [
+          90.0,
+          90.0,
+          -90.0,
+          90.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "period_s": 0.05,
+        "rate_hz": 20.0,
+        "max_velocity_rad_s": 0.8726646259971648,
+        "source_role": "real_arm_PD_command_cap_not_complete_planner_dynamics"
+      }
+    }
+  },
+  "act": {
+    "runtime": {
+      "state_dim": 50,
+      "state_dim_basis": "declared_config_and_50_entry_joint_map_not_checkpoint_verification",
+      "action_dim": 51,
+      "default_chunk_size": 100,
+      "policy_config_defaults": {
+        "lr": null,
+        "num_queries": 100,
+        "kl_weight": 10,
+        "hidden_dim": 512,
+        "dim_feedforward": 3200,
+        "lr_backbone": 1e-05,
+        "backbone": "resnet18",
+        "enc_layers": 5,
+        "dec_layers": 8,
+        "nheads": 8,
+        "camera_names": [
+          "head_camera"
+        ],
+        "vq": false,
+        "vq_class": null,
+        "vq_dim": null,
+        "action_dim": 51,
+        "no_encoder": false,
+        "temporal_agg": false
+      },
+      "inference_trigger": "camera_image_callback",
+      "fixed_frequency_timer": false,
+      "query_every_eligible_callbacks": 100,
+      "temporal_aggregation_enabled": false,
+      "skips_publish_on_query_callback": true,
+      "query_callback_zero_action_not_published": true,
+      "warnings": [
+        "Source query callback computes a chunk but publishes only in the else branch; chunk index zero is skipped."
+      ]
+    },
+    "documented_architecture": {
+      "Backbone": {
+        "value": "ResNet-18 (Frozen BatchNorm, ImageNet pretrained)",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 16,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "Main Transformer": {
+        "value": "Encoder 5 layers + Decoder 8 layers",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 17,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "CVAE Encoder": {
+        "value": "Transformer Encoder 5 layers",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 18,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "Hidden / FFN Dim": {
+        "value": "512 / 3,200 (8 heads)",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 19,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "\uc785\ub825 (Image)": {
+        "value": "640\u00d7480 RGB \ub2e8\uc77c \uce74\uba54\ub77c (`head_camera_rgb`)",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 20,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "\uc785\ub825 (State)": {
+        "value": "50\ucc28\uc6d0 (lift 2 + pan-tilt 2 + \uc591\ud314 14 + \uc591\uc190 32)",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 21,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "\ucd9c\ub825 (Action)": {
+        "value": "51\ucc28\uc6d0 \uad00\uc808 \uba85\ub839",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 22,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "Action Chunk Size": {
+        "value": "100 steps",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 23,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "\uc804\uccb4 \ud30c\ub77c\ubbf8\ud130": {
+        "value": "98,120,500 (98.12M)",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 29,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      },
+      "Checkpoint \ud06c\uae30 (FP32)": {
+        "value": "392.5 MB",
+        "provenance": {
+          "path": "ckpt/README.md",
+          "line": 32,
+          "kind": "documented_claim",
+          "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+        }
+      }
+    },
+    "historical_benchmark": {
+      "measured_by_this_workspace": false,
+      "checkpoint_verified": false,
+      "measurement_scope": "documented_ACT_forward_action_chunk_not_motion_planning",
+      "environment": {
+        "GPU": {
+          "value": "NVIDIA RTX 6000 Ada Generation (48GB VRAM)",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 99,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "CUDA": {
+          "value": "11.7",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 100,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "PyTorch": {
+          "value": "2.0.1+cu117",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 101,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "\uc815\ubc00\ub3c4": {
+          "value": "FP32 (\uc591\uc790\ud654 \uc5c6\uc74c)",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 102,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "\uce21\uc815 \ubc29\ubc95": {
+          "value": "50\ud68c GPU warm-up \ud6c4 500\ud68c \ubc18\ubcf5 \ucd94\ub860",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 103,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        }
+      },
+      "metrics": {
+        "\ud3c9\uade0": {
+          "value": "6.99 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 110,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "\uc911\uc559\uac12": {
+          "value": "6.97 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 111,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "\ud45c\uc900\ud3b8\ucc28": {
+          "value": "0.27 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 112,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "p90": {
+          "value": "7.39 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 113,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "p95": {
+          "value": "7.48 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 114,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "p99": {
+          "value": "7.71 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 115,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "\ucd5c\ub300(\ucd5c\uc545)": {
+          "value": "8.17 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 116,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        },
+        "\ucd5c\uc18c": {
+          "value": "6.55 ms",
+          "provenance": {
+            "path": "ckpt/README.md",
+            "line": 117,
+            "kind": "documented_claim",
+            "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596"
+          }
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "declared": {
+      "root": {
+        "nlopt": {
+          "requirement": "nlopt==2.7.1",
+          "specifier": "==2.7.1",
+          "provenance": {
+            "path": "requirements.txt",
+            "line": 97,
+            "kind": "dependency_declaration",
+            "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27"
+          }
+        },
+        "numpy": {
+          "requirement": "numpy==1.26.4",
+          "specifier": "==1.26.4",
+          "provenance": {
+            "path": "requirements.txt",
+            "line": 99,
+            "kind": "dependency_declaration",
+            "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27"
+          }
+        },
+        "pin": {
+          "requirement": "pin<3",
+          "specifier": "<3",
+          "provenance": {
+            "path": "requirements.txt",
+            "line": 135,
+            "kind": "dependency_declaration",
+            "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27"
+          }
+        },
+        "torch": {
+          "requirement": "torch",
+          "specifier": null,
+          "provenance": {
+            "path": "requirements.txt",
+            "line": 185,
+            "kind": "dependency_declaration",
+            "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27"
+          }
+        },
+        "torchaudio": {
+          "requirement": "torchaudio",
+          "specifier": null,
+          "provenance": {
+            "path": "requirements.txt",
+            "line": 186,
+            "kind": "dependency_declaration",
+            "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27"
+          }
+        },
+        "torchvision": {
+          "requirement": "torchvision==0.15.2",
+          "specifier": "==0.15.2",
+          "provenance": {
+            "path": "requirements.txt",
+            "line": 187,
+            "kind": "dependency_declaration",
+            "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27"
+          }
+        }
+      },
+      "teleop": {
+        "isaacsim": {
+          "requirement": "isaacsim==4.5.0.0",
+          "specifier": "==4.5.0.0",
+          "provenance": {
+            "path": "teleop/requirements.txt",
+            "line": 85,
+            "kind": "dependency_declaration",
+            "sha256": "172c1542c2bd73c871e2f5ce3c663ee30d378ac96b8c5096ef2d4d175ab03b84"
+          }
+        },
+        "nlopt": {
+          "requirement": "nlopt==2.7.1",
+          "specifier": "==2.7.1",
+          "provenance": {
+            "path": "teleop/requirements.txt",
+            "line": 135,
+            "kind": "dependency_declaration",
+            "sha256": "172c1542c2bd73c871e2f5ce3c663ee30d378ac96b8c5096ef2d4d175ab03b84"
+          }
+        },
+        "numpy": {
+          "requirement": "numpy==1.23.0",
+          "specifier": "==1.23.0",
+          "provenance": {
+            "path": "teleop/requirements.txt",
+            "line": 136,
+            "kind": "dependency_declaration",
+            "sha256": "172c1542c2bd73c871e2f5ce3c663ee30d378ac96b8c5096ef2d4d175ab03b84"
+          }
+        },
+        "torch": {
+          "requirement": "torch==2.5.1+cu118",
+          "specifier": "==2.5.1+cu118",
+          "provenance": {
+            "path": "teleop/requirements.txt",
+            "line": 289,
+            "kind": "dependency_declaration",
+            "sha256": "172c1542c2bd73c871e2f5ce3c663ee30d378ac96b8c5096ef2d4d175ab03b84"
+          }
+        },
+        "torchvision": {
+          "requirement": "torchvision==0.20.1+cu118",
+          "specifier": "==0.20.1+cu118",
+          "provenance": {
+            "path": "teleop/requirements.txt",
+            "line": 290,
+            "kind": "dependency_declaration",
+            "sha256": "172c1542c2bd73c871e2f5ce3c663ee30d378ac96b8c5096ef2d4d175ab03b84"
+          }
+        }
+      }
+    },
+    "contradictions": [
+      {
+        "package": "numpy",
+        "root": "numpy==1.26.4",
+        "teleop": "numpy==1.23.0"
+      },
+      {
+        "package": "torch",
+        "root": "torch",
+        "teleop": "torch==2.5.1+cu118"
+      },
+      {
+        "package": "torchvision",
+        "root": "torchvision==0.15.2",
+        "teleop": "torchvision==0.20.1+cu118"
+      }
+    ],
+    "installed_versions_verified": false,
+    "curobo_version_declared": false
+  },
+  "checkpoint_inventory": {
+    "present_files": [],
+    "contents_loaded": false
+  },
+  "sources": {
+    "config/topic.yaml": {
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620",
+      "size_bytes": 2756
+    },
+    "teleop/cfg/config.yaml": {
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec",
+      "size_bytes": 488
+    },
+    "teleop/teleoperation.py": {
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524",
+      "size_bytes": 45148
+    },
+    "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py": {
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494",
+      "size_bytes": 13916
+    },
+    "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py": {
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c",
+      "size_bytes": 4501
+    },
+    "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py": {
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a",
+      "size_bytes": 4623
+    },
+    "act-plus-plus/evaluation.py": {
+      "sha256": "c253988b64005b6e15b11d7739a8aa5d73c3962d2839127dc5be0f8b0b5c163d",
+      "size_bytes": 26055
+    },
+    "ckpt/README.md": {
+      "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596",
+      "size_bytes": 12603
+    },
+    "requirements.txt": {
+      "sha256": "dec6210d9396ca047d2a1b0ebbfcb4c650f1d0391b57142ace155cc7a4d14c27",
+      "size_bytes": 3859
+    },
+    "teleop/requirements.txt": {
+      "sha256": "172c1542c2bd73c871e2f5ce3c663ee30d378ac96b8c5096ef2d4d175ab03b84",
+      "size_bytes": 6909
+    }
+  },
+  "provenance": {
+    "topics.real_robot": {
+      "path": "config/topic.yaml",
+      "line": 2,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.hand_type": {
+      "path": "config/topic.yaml",
+      "line": 3,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.sim": {
+      "path": "config/topic.yaml",
+      "line": 5,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.sim.mode": {
+      "path": "config/topic.yaml",
+      "line": 6,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.sim.image": {
+      "path": "config/topic.yaml",
+      "line": 7,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.sim.state": {
+      "path": "config/topic.yaml",
+      "line": 8,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.sim.action": {
+      "path": "config/topic.yaml",
+      "line": 9,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.sim.action_names": {
+      "path": "config/topic.yaml",
+      "line": 10,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.real": {
+      "path": "config/topic.yaml",
+      "line": 22,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.real.mode": {
+      "path": "config/topic.yaml",
+      "line": 23,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.real.image": {
+      "path": "config/topic.yaml",
+      "line": 24,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.real.state": {
+      "path": "config/topic.yaml",
+      "line": 25,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.real.action": {
+      "path": "config/topic.yaml",
+      "line": 26,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "topics.real.action_names": {
+      "path": "config/topic.yaml",
+      "line": 27,
+      "kind": "configuration",
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620"
+    },
+    "ik.parameters.eps": {
+      "path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "line": 83,
+      "kind": "code",
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494"
+    },
+    "ik.parameters.IT_MAX": {
+      "path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "line": 84,
+      "kind": "code",
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494"
+    },
+    "ik.parameters.DT": {
+      "path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "line": 85,
+      "kind": "code",
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494"
+    },
+    "ik.parameters.damp": {
+      "path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "line": 86,
+      "kind": "code",
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494"
+    },
+    "ik.joint_lower_limits_rad": {
+      "path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "line": 77,
+      "kind": "code",
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494"
+    },
+    "ik.joint_upper_limits_rad": {
+      "path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "line": 78,
+      "kind": "code",
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494"
+    },
+    "ik.selected_solver_module": {
+      "path": "teleop/teleoperation.py",
+      "line": 21,
+      "kind": "code",
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524"
+    },
+    "ik.model_urdf_reference": {
+      "path": "teleop/teleoperation.py",
+      "line": 83,
+      "kind": "code",
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524"
+    },
+    "ik.robot_arm_length_m": {
+      "path": "teleop/teleoperation.py",
+      "line": 86,
+      "kind": "code",
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524"
+    },
+    "ik.human_arm_length_m": {
+      "path": "teleop/teleoperation.py",
+      "line": 87,
+      "kind": "code",
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524"
+    },
+    "ik.shoulder_offset_m": {
+      "path": "teleop/teleoperation.py",
+      "line": 84,
+      "kind": "code",
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524"
+    },
+    "ik.neck_offset_m": {
+      "path": "teleop/teleoperation.py",
+      "line": 84,
+      "kind": "code",
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524"
+    },
+    "control.teleop.rate_hz": {
+      "path": "teleop/cfg/config.yaml",
+      "line": 29,
+      "kind": "configuration",
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec"
+    },
+    "control.teleop.mode": {
+      "path": "teleop/cfg/config.yaml",
+      "line": 21,
+      "kind": "configuration",
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec"
+    },
+    "control.teleop.p_gain": {
+      "path": "teleop/cfg/config.yaml",
+      "line": 22,
+      "kind": "configuration",
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec"
+    },
+    "control.teleop.d_gain": {
+      "path": "teleop/cfg/config.yaml",
+      "line": 23,
+      "kind": "configuration",
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec"
+    },
+    "control.real_arm.left.p_gain": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "line": 31,
+      "kind": "code",
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c"
+    },
+    "control.real_arm.left.d_gain": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "line": 32,
+      "kind": "code",
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c"
+    },
+    "control.real_arm.left.max_velocity_deg_s": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "line": 33,
+      "kind": "code",
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c"
+    },
+    "control.real_arm.left.initial_target_deg": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "line": 35,
+      "kind": "code",
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c"
+    },
+    "control.real_arm.left.period_s": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "line": 44,
+      "kind": "code",
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c"
+    },
+    "control.real_arm.right.p_gain": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "line": 31,
+      "kind": "code",
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a"
+    },
+    "control.real_arm.right.d_gain": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "line": 32,
+      "kind": "code",
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a"
+    },
+    "control.real_arm.right.max_velocity_deg_s": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "line": 33,
+      "kind": "code",
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a"
+    },
+    "control.real_arm.right.initial_target_deg": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "line": 35,
+      "kind": "code",
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a"
+    },
+    "control.real_arm.right.period_s": {
+      "path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "line": 44,
+      "kind": "code",
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a"
+    },
+    "act.runtime.skips_publish_on_query_callback": {
+      "path": "act-plus-plus/evaluation.py",
+      "line": 509,
+      "kind": "code",
+      "sha256": "c253988b64005b6e15b11d7739a8aa5d73c3962d2839127dc5be0f8b0b5c163d"
+    },
+    "act.runtime.policy_config_defaults": {
+      "path": "act-plus-plus/evaluation.py",
+      "line": 323,
+      "kind": "code_default",
+      "sha256": "c253988b64005b6e15b11d7739a8aa5d73c3962d2839127dc5be0f8b0b5c163d"
+    },
+    "act.runtime.default_chunk_size": {
+      "path": "act-plus-plus/evaluation.py",
+      "line": 584,
+      "kind": "code_default",
+      "sha256": "c253988b64005b6e15b11d7739a8aa5d73c3962d2839127dc5be0f8b0b5c163d"
+    },
+    "act.runtime.state_dim": {
+      "path": "teleop/cfg/config.yaml",
+      "line": 9,
+      "kind": "configuration",
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec"
+    },
+    "act.runtime.inference_trigger": {
+      "path": "act-plus-plus/evaluation.py",
+      "line": 491,
+      "kind": "code",
+      "sha256": "c253988b64005b6e15b11d7739a8aa5d73c3962d2839127dc5be0f8b0b5c163d"
+    }
+  },
+  "warnings": [
+    "Source defaults and documented measurements are not verified checkpoint or hardware limits.",
+    "The selected original teleoperation IK path is CPU Pinocchio; the optional cuRobo backend is a separate integration."
+  ]
+}

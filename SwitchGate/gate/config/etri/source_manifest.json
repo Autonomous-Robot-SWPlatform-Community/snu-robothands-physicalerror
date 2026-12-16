@@ -1,0 +1,5292 @@
+{
+  "requested_reference_url": "https://github.com/Autonomous-Robot-SWPlatform/etri-robot-hands/tree/main/ckpt",
+  "remote_reference_status": "local_extracted_repository_inspected",
+  "remote_commit": null,
+  "checkpoint_files_inspected": [],
+  "urdf_source": "user workspace sibling robot_joint_visualizer/etri_dualarm_robot.urdf",
+  "urdf_sha256": "99f1156f2b2640eed46d5fa8afc6c626563a0b9da98686c6b10b8f3e9fdcc351",
+  "state_log_source": "robot_joint_visualizer/run_000_states.csv",
+  "state_log_sha256": "3ae0fd4e843bef9c1016c69b3a06852dfd09b6c63188bd106ce68f46904b7614",
+  "valid_recorded_samples": 372,
+  "robot_name": "etri_dualarm_robot",
+  "link_count": 82,
+  "joint_count": 81,
+  "movable_joint_count": 50,
+  "input_position_units": "URDF SI assumption: rad for rotary, m for prismatic",
+  "state_fixture_policy": "recorded positions; all initial velocities/accelerations assumed zero for offline static planning; recorded velocities retained separately",
+  "goal_policy": "recorded later position as a reproducible joint-space fixture, not a recovered commanded task goal",
+  "declared_mesh_files": [
+    "meshes/camera_bracket_link_collisions.obj",
+    "meshes/camera_bracket_link_visuals_low.obj",
+    "meshes/ewellix_lift_base_link_collisions.obj",
+    "meshes/ewellix_lift_base_link_visuals_low.obj",
+    "meshes/ewellix_lift_top2_link_collisions.obj",
+    "meshes/ewellix_lift_top2_link_visuals_low.obj",
+    "meshes/ewellix_lift_top_link_collisions.obj",
+    "meshes/ewellix_lift_top_link_visuals_low.obj",
+    "meshes/kinova_base_collisions.obj",
+    "meshes/kinova_base_visuals_low.obj",
+    "meshes/left_base_link_collisions.obj",
+    "meshes/left_base_link_visuals_low.obj",
+    "meshes/left_bracelet_link_collisions.obj",
+    "meshes/left_bracelet_link_visuals_low.obj",
+    "meshes/left_forearm_link_collisions.obj",
+    "meshes/left_forearm_link_visuals_low.obj",
+    "meshes/left_half_arm_1_link_collisions.obj",
+    "meshes/left_half_arm_1_link_visuals_low.obj",
+    "meshes/left_half_arm_2_link_collisions.obj",
+    "meshes/left_half_arm_2_link_visuals_low.obj",
+    "meshes/left_hand_link_0_visuals_low.obj",
+    "meshes/left_hand_link_10_visuals_low.obj",
+    "meshes/left_hand_link_11_tip_visuals_low.obj",
+    "meshes/left_hand_link_11_visuals_low.obj",
+    "meshes/left_hand_link_12_visuals_low.obj",
+    "meshes/left_hand_link_13_visuals_low.obj",
+    "meshes/left_hand_link_14_visuals_low.obj",
+    "meshes/left_hand_link_15_tip_visuals_low.obj",
+    "meshes/left_hand_link_15_visuals_low.obj",
+    "meshes/left_hand_link_1_visuals_low.obj",
+    "meshes/left_hand_link_2_visuals_low.obj",
+    "meshes/left_hand_link_3_tip_visuals_low.obj",
+    "meshes/left_hand_link_3_visuals_low.obj",
+    "meshes/left_hand_link_4_visuals_low.obj",
+    "meshes/left_hand_link_5_visuals_low.obj",
+    "meshes/left_hand_link_6_visuals_low.obj",
+    "meshes/left_hand_link_7_tip_visuals_low.obj",
+    "meshes/left_hand_link_7_visuals_low.obj",
+    "meshes/left_hand_link_8_visuals_low.obj",
+    "meshes/left_hand_link_9_visuals_low.obj",
+    "meshes/left_hand_palm_link_visuals_low.obj",
+    "meshes/left_shoulder_link_collisions.obj",
+    "meshes/left_shoulder_link_visuals_low.obj",
+    "meshes/left_spherical_wrist_1_link_collisions.obj",
+    "meshes/left_spherical_wrist_1_link_visuals_low.obj",
+    "meshes/left_spherical_wrist_2_link_collisions.obj",
+    "meshes/left_spherical_wrist_2_link_visuals_low.obj",
+    "meshes/lift_base_link_collisions.obj",
+    "meshes/lift_base_link_visuals_low.obj",
+    "meshes/pan_horn_link_collisions.obj",
+    "meshes/pan_horn_link_visuals_low.obj",
+    "meshes/pan_motor_link_collisions.obj",
+    "meshes/pan_motor_link_visuals_low.obj",
+    "meshes/pan_struct_link_collisions.obj",
+    "meshes/pan_struct_link_visuals_low.obj",
+    "meshes/right_base_link_collisions.obj",
+    "meshes/right_base_link_visuals_low.obj",
+    "meshes/right_bracelet_link_collisions.obj",
+    "meshes/right_bracelet_link_visuals_low.obj",
+    "meshes/right_forearm_link_collisions.obj",
+    "meshes/right_forearm_link_visuals_low.obj",
+    "meshes/right_half_arm_1_link_collisions.obj",
+    "meshes/right_half_arm_1_link_visuals_low.obj",
+    "meshes/right_half_arm_2_link_collisions.obj",
+    "meshes/right_half_arm_2_link_visuals_low.obj",
+    "meshes/right_hand_link_0_visuals_low.obj",
+    "meshes/right_hand_link_10_visuals_low.obj",
+    "meshes/right_hand_link_11_tip_visuals_low.obj",
+    "meshes/right_hand_link_11_visuals_low.obj",
+    "meshes/right_hand_link_12_visuals_low.obj",
+    "meshes/right_hand_link_13_visuals_low.obj",
+    "meshes/right_hand_link_14_visuals_low.obj",
+    "meshes/right_hand_link_15_tip_visuals_low.obj",
+    "meshes/right_hand_link_15_visuals_low.obj",
+    "meshes/right_hand_link_1_visuals_low.obj",
+    "meshes/right_hand_link_2_visuals_low.obj",
+    "meshes/right_hand_link_3_tip_visuals_low.obj",
+    "meshes/right_hand_link_3_visuals_low.obj",
+    "meshes/right_hand_link_4_visuals_low.obj",
+    "meshes/right_hand_link_5_visuals_low.obj",
+    "meshes/right_hand_link_6_visuals_low.obj",
+    "meshes/right_hand_link_7_tip_visuals_low.obj",
+    "meshes/right_hand_link_7_visuals_low.obj",
+    "meshes/right_hand_link_8_visuals_low.obj",
+    "meshes/right_hand_link_9_visuals_low.obj",
+    "meshes/right_hand_palm_link_visuals_low.obj",
+    "meshes/right_shoulder_link_collisions.obj",
+    "meshes/right_shoulder_link_visuals_low.obj",
+    "meshes/right_spherical_wrist_1_link_collisions.obj",
+    "meshes/right_spherical_wrist_1_link_visuals_low.obj",
+    "meshes/right_spherical_wrist_2_link_collisions.obj",
+    "meshes/right_spherical_wrist_2_link_visuals_low.obj",
+    "meshes/tilt_horn_link_collisions.obj",
+    "meshes/tilt_horn_link_visuals_low.obj"
+  ],
+  "source_urdf_missing_mesh_files": [
+    "meshes/camera_bracket_link_collisions.obj",
+    "meshes/camera_bracket_link_visuals_low.obj",
+    "meshes/ewellix_lift_base_link_collisions.obj",
+    "meshes/ewellix_lift_base_link_visuals_low.obj",
+    "meshes/ewellix_lift_top2_link_collisions.obj",
+    "meshes/ewellix_lift_top2_link_visuals_low.obj",
+    "meshes/ewellix_lift_top_link_collisions.obj",
+    "meshes/ewellix_lift_top_link_visuals_low.obj",
+    "meshes/kinova_base_collisions.obj",
+    "meshes/kinova_base_visuals_low.obj",
+    "meshes/left_base_link_collisions.obj",
+    "meshes/left_base_link_visuals_low.obj",
+    "meshes/left_bracelet_link_collisions.obj",
+    "meshes/left_bracelet_link_visuals_low.obj",
+    "meshes/left_forearm_link_collisions.obj",
+    "meshes/left_forearm_link_visuals_low.obj",
+    "meshes/left_half_arm_1_link_collisions.obj",
+    "meshes/left_half_arm_1_link_visuals_low.obj",
+    "meshes/left_half_arm_2_link_collisions.obj",
+    "meshes/left_half_arm_2_link_visuals_low.obj",
+    "meshes/left_hand_link_0_visuals_low.obj",
+    "meshes/left_hand_link_10_visuals_low.obj",
+    "meshes/left_hand_link_11_tip_visuals_low.obj",
+    "meshes/left_hand_link_11_visuals_low.obj",
+    "meshes/left_hand_link_12_visuals_low.obj",
+    "meshes/left_hand_link_13_visuals_low.obj",
+    "meshes/left_hand_link_14_visuals_low.obj",
+    "meshes/left_hand_link_15_tip_visuals_low.obj",
+    "meshes/left_hand_link_15_visuals_low.obj",
+    "meshes/left_hand_link_1_visuals_low.obj",
+    "meshes/left_hand_link_2_visuals_low.obj",
+    "meshes/left_hand_link_3_tip_visuals_low.obj",
+    "meshes/left_hand_link_3_visuals_low.obj",
+    "meshes/left_hand_link_4_visuals_low.obj",
+    "meshes/left_hand_link_5_visuals_low.obj",
+    "meshes/left_hand_link_6_visuals_low.obj",
+    "meshes/left_hand_link_7_tip_visuals_low.obj",
+    "meshes/left_hand_link_7_visuals_low.obj",
+    "meshes/left_hand_link_8_visuals_low.obj",
+    "meshes/left_hand_link_9_visuals_low.obj",
+    "meshes/left_hand_palm_link_visuals_low.obj",
+    "meshes/left_shoulder_link_collisions.obj",
+    "meshes/left_shoulder_link_visuals_low.obj",
+    "meshes/left_spherical_wrist_1_link_collisions.obj",
+    "meshes/left_spherical_wrist_1_link_visuals_low.obj",
+    "meshes/left_spherical_wrist_2_link_collisions.obj",
+    "meshes/left_spherical_wrist_2_link_visuals_low.obj",
+    "meshes/lift_base_link_collisions.obj",
+    "meshes/lift_base_link_visuals_low.obj",
+    "meshes/pan_horn_link_collisions.obj",
+    "meshes/pan_horn_link_visuals_low.obj",
+    "meshes/pan_motor_link_collisions.obj",
+    "meshes/pan_motor_link_visuals_low.obj",
+    "meshes/pan_struct_link_collisions.obj",
+    "meshes/pan_struct_link_visuals_low.obj",
+    "meshes/right_base_link_collisions.obj",
+    "meshes/right_base_link_visuals_low.obj",
+    "meshes/right_bracelet_link_collisions.obj",
+    "meshes/right_bracelet_link_visuals_low.obj",
+    "meshes/right_forearm_link_collisions.obj",
+    "meshes/right_forearm_link_visuals_low.obj",
+    "meshes/right_half_arm_1_link_collisions.obj",
+    "meshes/right_half_arm_1_link_visuals_low.obj",
+    "meshes/right_half_arm_2_link_collisions.obj",
+    "meshes/right_half_arm_2_link_visuals_low.obj",
+    "meshes/right_hand_link_0_visuals_low.obj",
+    "meshes/right_hand_link_10_visuals_low.obj",
+    "meshes/right_hand_link_11_tip_visuals_low.obj",
+    "meshes/right_hand_link_11_visuals_low.obj",
+    "meshes/right_hand_link_12_visuals_low.obj",
+    "meshes/right_hand_link_13_visuals_low.obj",
+    "meshes/right_hand_link_14_visuals_low.obj",
+    "meshes/right_hand_link_15_tip_visuals_low.obj",
+    "meshes/right_hand_link_15_visuals_low.obj",
+    "meshes/right_hand_link_1_visuals_low.obj",
+    "meshes/right_hand_link_2_visuals_low.obj",
+    "meshes/right_hand_link_3_tip_visuals_low.obj",
+    "meshes/right_hand_link_3_visuals_low.obj",
+    "meshes/right_hand_link_4_visuals_low.obj",
+    "meshes/right_hand_link_5_visuals_low.obj",
+    "meshes/right_hand_link_6_visuals_low.obj",
+    "meshes/right_hand_link_7_tip_visuals_low.obj",
+    "meshes/right_hand_link_7_visuals_low.obj",
+    "meshes/right_hand_link_8_visuals_low.obj",
+    "meshes/right_hand_link_9_visuals_low.obj",
+    "meshes/right_hand_palm_link_visuals_low.obj",
+    "meshes/right_shoulder_link_collisions.obj",
+    "meshes/right_shoulder_link_visuals_low.obj",
+    "meshes/right_spherical_wrist_1_link_collisions.obj",
+    "meshes/right_spherical_wrist_1_link_visuals_low.obj",
+    "meshes/right_spherical_wrist_2_link_collisions.obj",
+    "meshes/right_spherical_wrist_2_link_visuals_low.obj",
+    "meshes/tilt_horn_link_collisions.obj",
+    "meshes/tilt_horn_link_visuals_low.obj"
+  ],
+  "missing_mesh_files": [],
+  "missing_inputs": [
+    "trained task config/normalization/tensor weights",
+    "verified hardware acceleration/jerk limits",
+    "validated self-collision model",
+    "live robot/world state and task goals"
+  ],
+  "collision_geometry_counts": {
+    "mesh": 26,
+    "box": 34,
+    "sphere": 8,
+    "cylinder": 2
+  },
+  "repository_workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main",
+  "repository_source_files_inspected": 25,
+  "checkpoint_weight_file_count": 0,
+  "checkpoint_task_count": 0,
+  "checkpoint_status": "README_only_no_trained_weights_or_normalization",
+  "local_repository_content_fingerprint": "5efa4f5b3905464a4d07d26e89bd40621a61424fa298da0fc689a52044497967",
+  "geometry_export_report": "src/resource_admission_gate/config/etri/usd_geometry_manifest.json",
+  "geometry_source": "original_repository_USD_meshes_not_synthetic_skeleton",
+  "urdf_usd_joint_origin_agreement": {
+    "joint_count": 81,
+    "maximum_translation_error_m": 0.00024684999414086343,
+    "maximum_rotation_matrix_element_error": 0.0007853029939649536,
+    "outside_1e_5_tolerance": [
+      {
+        "joint_name": "right_joint_3",
+        "translation_max_abs_error_m": 2.0000119209289194e-05,
+        "rotation_matrix_max_abs_error": 9.500307345589043e-05,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0063749998807907104,
+            -0.21038000285625458,
+            1.415534329927295e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            9.142679476936699e-05,
+            0.9999999958205705,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999958205705,
+            9.142679476936699e-05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.006395,
+            -0.2103794,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_4",
+        "translation_max_abs_error_m": 3.989988079071069e-05,
+        "rotation_matrix_max_abs_error": 9.470307345715856e-05,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.21038000285625458,
+            0.0063749998807907104,
+            4.6713744618344006e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            9.112679477063512e-05,
+            -0.9999999958479536,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999958479536,
+            9.112679477063512e-05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.2103813,
+            0.0063351,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_5",
+        "translation_max_abs_error_m": 0.00016370011920928927,
+        "rotation_matrix_max_abs_error": 0.0007853029939649536,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0063749998807907104,
+            -0.20843000710010529,
+            1.415534329927295e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.0007817267152784302,
+            0.9999996944516246,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999996944516246,
+            0.0007817267152784302,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0065387,
+            -0.2084249,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_6",
+        "translation_max_abs_error_m": 0.00024684999414086343,
+        "rotation_matrix_max_abs_error": 0.000785102994025566,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.10593000054359436,
+            0.00017504999414086342,
+            2.352118512041076e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.0007815267153390426,
+            -0.99999969460795,
+            -0.0,
+            0.0
+          ],
+          [
+            0.99999969460795,
+            0.0007815267153390426,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.1059351,
+            -7.18e-05,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_7",
+        "translation_max_abs_error_m": 8.315000585913657e-05,
+        "rotation_matrix_max_abs_error": 0.000785102994025566,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.00017504999414086342,
+            -0.10593000054359436,
+            3.8868906791137063e-20,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.0007815267153390426,
+            0.99999969460795,
+            0.0,
+            0.0
+          ],
+          [
+            -0.99999969460795,
+            0.0007815267153390426,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0002582,
+            -0.1059299,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_end_effector",
+        "translation_max_abs_error_m": 0.0001315,
+        "rotation_matrix_max_abs_error": 0.0007849873421877806,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.9999999999999963,
+            -8.742277974146479e-08,
+            8.135128085091684e-31,
+            0.0
+          ],
+          [
+            -8.742277974146479e-08,
+            -0.9999999999999964,
+            1.941175658914158e-23,
+            0.0
+          ],
+          [
+            -4.440892098500626e-16,
+            0.0,
+            -1.0000000000000002,
+            0.0
+          ],
+          [
+            -0.061524998396635056,
+            0.0,
+            1.3661293961994016e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.9999996919660108,
+            0.0007848999194080391,
+            8.346139289560677e-21,
+            0.0
+          ],
+          [
+            0.0007848999194080382,
+            -0.9999996919660099,
+            -4.6410207131640805e-08,
+            0.0
+          ],
+          [
+            -3.642736782898912e-11,
+            4.641019283571956e-08,
+            -0.9999999999999991,
+            0.0
+          ],
+          [
+            -0.0615252,
+            -0.0001315,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "all_checks": [
+      {
+        "joint_name": "lift_base_link_joint",
+        "translation_max_abs_error_m": 0.0,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "root_joint",
+        "translation_max_abs_error_m": 0.0,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "ewellix_lift_base_joint",
+        "translation_max_abs_error_m": 0.0,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "ewellix_lift_top_joint",
+        "translation_max_abs_error_m": 2.2351741811588166e-10,
+        "rotation_matrix_max_abs_error": 2.67948966348186e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.009999999776482582,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.0,
+            0.9999999999999997,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999999999997,
+            -0.0,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.01,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "ewellix_lift_top2_joint",
+        "translation_max_abs_error_m": 6.705522526129215e-10,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.029999999329447746,
+            0.0,
+            -6.661337998858429e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.03,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "kinova_base_joint",
+        "translation_max_abs_error_m": 1.239776614703203e-08,
+        "rotation_matrix_max_abs_error": 2.67948966348186e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.5379999876022339,
+            0.0,
+            -1.1945999469680977e-16,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.0,
+            -0.9999999999999997,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.9999999999999997,
+            0.0,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            0.538,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_base_joint",
+        "translation_max_abs_error_m": 2.384185793236071e-09,
+        "rotation_matrix_max_abs_error": 8.849412336253693e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0007962382166099014,
+            -0.9999996830023009,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999996830023009,
+            0.0007962382166099014,
+            0.0
+          ],
+          [
+            0.0,
+            0.04202999919652939,
+            0.1899999976158142,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0007963267107332639,
+            -0.9999996829318347,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999996829318347,
+            0.0007963267107332639,
+            0.0
+          ],
+          [
+            0.0,
+            0.04203,
+            0.19,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "pan_struct_joint",
+        "translation_max_abs_error_m": 1.1920928966180355e-08,
+        "rotation_matrix_max_abs_error": 2.67948966348186e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.32499998807907104,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.0,
+            0.9999999999999997,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999999999997,
+            -0.0,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.325,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_base_joint",
+        "translation_max_abs_error_m": 2.384185793236071e-09,
+        "rotation_matrix_max_abs_error": 8.849412336253693e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0007962382166099014,
+            0.9999996830023009,
+            0.0
+          ],
+          [
+            0.0,
+            -0.9999996830023009,
+            0.0007962382166099014,
+            0.0
+          ],
+          [
+            0.0,
+            -0.04157000035047531,
+            0.1899999976158142,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0007963267107332639,
+            0.9999996829318347,
+            0.0
+          ],
+          [
+            0.0,
+            -0.9999996829318347,
+            0.0007963267107332639,
+            0.0
+          ],
+          [
+            0.0,
+            -0.04157,
+            0.19,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_1",
+        "translation_max_abs_error_m": 6.027221666204952e-09,
+        "rotation_matrix_max_abs_error": 1.4641020703104572e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            7.239980564685734e-06,
+            -0.9999999999737915,
+            0.0
+          ],
+          [
+            0.0,
+            -0.9999999999737916,
+            -7.239980564685734e-06,
+            0.0
+          ],
+          [
+            -1.0000000000000002,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.15643000602722168,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -5.293543381412746e-13,
+            7.2267948965272154e-06,
+            -0.9999999999738869,
+            0.0
+          ],
+          [
+            1.4641020703104445e-07,
+            -0.999999999973876,
+            -7.226794896527215e-06,
+            0.0
+          ],
+          [
+            -0.9999999999999893,
+            -1.4641020703104572e-07,
+            -5.289102489314246e-13,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.15643,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_2",
+        "translation_max_abs_error_m": 5.912780820516161e-10,
+        "rotation_matrix_max_abs_error": 9.69264166705841e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.12838000059127808,
+            0.005375000182539225,
+            2.8506086511565626e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.6732051031940216e-06,
+            -0.9999999999932538,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999932538,
+            -3.6732051031940216e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.12838,
+            0.005375,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_3",
+        "translation_max_abs_error_m": 2.8562545661969807e-09,
+        "rotation_matrix_max_abs_error": 1.0307358278005552e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0063749998807907104,
+            -0.21038000285625458,
+            1.415534329927295e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.473205103743382e-06,
+            0.9999999999939685,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999999939685,
+            -3.473205103743382e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.006375,
+            -0.21038,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_4",
+        "translation_max_abs_error_m": 2.8562545661969807e-09,
+        "rotation_matrix_max_abs_error": 1.0307358278005552e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.21038000285625458,
+            0.0063749998807907104,
+            4.6713744618344006e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.473205103743382e-06,
+            -0.9999999999939685,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999939685,
+            -3.473205103743382e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.21038,
+            0.006375,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_5",
+        "translation_max_abs_error_m": 7.100105281487856e-09,
+        "rotation_matrix_max_abs_error": 1.0307358278005552e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0063749998807907104,
+            -0.20843000710010529,
+            1.415534329927295e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.473205103743382e-06,
+            0.9999999999939685,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999999939685,
+            -3.473205103743382e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.006375,
+            -0.20843,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_6",
+        "translation_max_abs_error_m": 4.999414086342036e-08,
+        "rotation_matrix_max_abs_error": 2.0307358306048684e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.10593000054359436,
+            0.00017504999414086342,
+            2.352118512041076e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.3732051034629507e-06,
+            -0.9999999999943108,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999943108,
+            -3.3732051034629507e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.10593,
+            0.000175,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_joint_7",
+        "translation_max_abs_error_m": 5.0005859136582074e-08,
+        "rotation_matrix_max_abs_error": 2.0307358306048684e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.00017504999414086342,
+            -0.10593000054359436,
+            3.8868906791137063e-20,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.3732051034629507e-06,
+            0.9999999999943108,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999999943108,
+            -3.3732051034629507e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0001751,
+            -0.10593,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_end_effector",
+        "translation_max_abs_error_m": 1.6033649477553702e-09,
+        "rotation_matrix_max_abs_error": 1.8742277974146463e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.9999999999999963,
+            -8.742277974146479e-08,
+            8.135128085091684e-31,
+            0.0
+          ],
+          [
+            -8.742277974146479e-08,
+            -0.9999999999999964,
+            1.941175658914158e-23,
+            0.0
+          ],
+          [
+            -4.440892098500626e-16,
+            0.0,
+            -1.0000000000000002,
+            0.0
+          ],
+          [
+            -0.061524998396635056,
+            0.0,
+            1.3661293961994016e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.999999999999995,
+            9.999999999999984e-08,
+            2.7610131682735413e-30,
+            0.0
+          ],
+          [
+            9.999999999999973e-08,
+            -0.9999999999999942,
+            -4.64102071103741e-08,
+            0.0
+          ],
+          [
+            -4.641020711037398e-15,
+            4.641020711037386e-08,
+            -0.9999999999999993,
+            0.0
+          ],
+          [
+            -0.061525,
+            -0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_camera_module",
+        "translation_max_abs_error_m": 1.3554096248147296e-09,
+        "rotation_matrix_max_abs_error": 4.4101256935533504e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -8.742277635143111e-08,
+            1.57852960400897e-24,
+            -0.9999999999999967,
+            0.0
+          ],
+          [
+            -8.742277657347537e-08,
+            -0.9999999999999967,
+            7.642741842825565e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999923,
+            8.742277657347571e-08,
+            8.742277635143076e-08,
+            0.0
+          ],
+          [
+            0.0030499999411404133,
+            0.05638999864459038,
+            6.772360319518918e-19,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.679489619072939e-08,
+            3.4130626156328556e-16,
+            -0.9999999999999999,
+            0.0
+          ],
+          [
+            3.5358979278185923e-07,
+            -0.9999999999999378,
+            9.133095643138492e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999373,
+            -3.5358979278185934e-07,
+            -2.67948967458409e-08,
+            0.0
+          ],
+          [
+            0.00305,
+            0.05639,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_color_module",
+        "translation_max_abs_error_m": 1.3554096248147296e-09,
+        "rotation_matrix_max_abs_error": 4.4101256935533504e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -8.742277635143111e-08,
+            1.57852960400897e-24,
+            -0.9999999999999967,
+            0.0
+          ],
+          [
+            -8.742277657347537e-08,
+            -0.9999999999999967,
+            7.642741842825565e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999923,
+            8.742277657347571e-08,
+            8.742277635143076e-08,
+            0.0
+          ],
+          [
+            0.0030499999411404133,
+            0.05638999864459038,
+            6.772360319518918e-19,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.679489619072939e-08,
+            3.4130626156328556e-16,
+            -0.9999999999999999,
+            0.0
+          ],
+          [
+            3.5358979278185923e-07,
+            -0.9999999999999378,
+            9.133095643138492e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999373,
+            -3.5358979278185934e-07,
+            -2.67948967458409e-08,
+            0.0
+          ],
+          [
+            0.00305,
+            0.05639,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_depth_module",
+        "translation_max_abs_error_m": 3.576278717609682e-10,
+        "rotation_matrix_max_abs_error": 4.4101256935533504e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -8.742277635143111e-08,
+            1.57852960400897e-24,
+            -0.9999999999999967,
+            0.0
+          ],
+          [
+            -8.742277657347537e-08,
+            -0.9999999999999967,
+            7.642741842825565e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999923,
+            8.742277657347571e-08,
+            8.742277635143076e-08,
+            0.0
+          ],
+          [
+            0.003049999941140407,
+            0.06599999964237213,
+            0.027499999850988388,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.679489619072939e-08,
+            3.4130626156328556e-16,
+            -0.9999999999999999,
+            0.0
+          ],
+          [
+            3.5358979278185923e-07,
+            -0.9999999999999378,
+            9.133095643138492e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999373,
+            -3.5358979278185934e-07,
+            -2.67948967458409e-08,
+            0.0
+          ],
+          [
+            0.00305,
+            0.066,
+            0.0275,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_tool_frame_joint",
+        "translation_max_abs_error_m": 0.0,
+        "rotation_matrix_max_abs_error": 4.995779578161108e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.9999999999998752,
+            4.995779578161108e-07,
+            0.0,
+            0.0
+          ],
+          [
+            -4.995779578161108e-07,
+            0.9999999999998752,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_tool_frame_to_left_hand_root_joint",
+        "translation_max_abs_error_m": 2.2351741811588166e-10,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            -1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.009999999776482582,
+            -0.009999999776482582,
+            -2.2204459996194763e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            5.551115123125783e-17,
+            0.0
+          ],
+          [
+            -7.320510347907927e-08,
+            5.329070518200751e-15,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            -0.9999999999999947,
+            7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            -0.01,
+            -0.01,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_root_to_base",
+        "translation_max_abs_error_m": 1.1920928966180355e-09,
+        "rotation_matrix_max_abs_error": 1.9909085399466326e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0949999988079071,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.9999999999999752,
+            9.980727406701761e-08,
+            1.9909085399466326e-07,
+            0.0
+          ],
+          [
+            -9.980729388560318e-08,
+            0.9999999999999901,
+            9.95454270213114e-08,
+            0.0
+          ],
+          [
+            -1.990908440593036e-07,
+            -9.95454468920283e-08,
+            0.9999999999999752,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.095,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_0",
+        "translation_max_abs_error_m": 9.99836012721949e-08,
+        "rotation_matrix_max_abs_error": 3.2134303246111884e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.0,
+            0.08715573921338966,
+            -0.996194698400954,
+            0.0
+          ],
+          [
+            0.0,
+            0.996194698400954,
+            0.08715573921338966,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.04349999874830246,
+            -0.001541999983601272,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -6.380242112413725e-09,
+            0.08715570707908643,
+            -0.9961947012123407,
+            0.0
+          ],
+          [
+            2.7856695422601163e-10,
+            0.9961947012123405,
+            0.08715570707908642,
+            0.0
+          ],
+          [
+            1.0,
+            2.785675856653569e-10,
+            -6.380242112413725e-09,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0435,
+            -0.0015419,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_12",
+        "translation_max_abs_error_m": 9.88262653378591e-08,
+        "rotation_matrix_max_abs_error": 5.1137899248487884e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.1102230246251565e-16,
+            -0.08715575556065758,
+            0.9961946969707531,
+            0.0
+          ],
+          [
+            -0.9999999999999999,
+            1.1102230246251565e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.9961946969707531,
+            -0.08715575556065747,
+            0.0
+          ],
+          [
+            -0.018200000748038292,
+            -0.019332999363541603,
+            -0.045986998826265335,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -6.380250106019503e-09,
+            -0.08715580669855622,
+            0.9961946924967651,
+            0.0
+          ],
+          [
+            -0.9999999999999998,
+            2.6971501254635655e-08,
+            -4.044919066359398e-09,
+            0.0
+          ],
+          [
+            -2.6516328466286154e-08,
+            -0.9961946924967647,
+            -0.08715580669855671,
+            0.0
+          ],
+          [
+            -0.0182,
+            -0.019333,
+            -0.0459869,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_4",
+        "translation_max_abs_error_m": 1.0002495944504922e-07,
+        "rotation_matrix_max_abs_error": 2.67948966348186e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.000699999975040555,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.0,
+            -0.9999999999999997,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.9999999999999997,
+            0.0,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0007001,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_8",
+        "translation_max_abs_error_m": 9.99836012721949e-08,
+        "rotation_matrix_max_abs_error": 3.2134303246111884e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.0,
+            -0.08715573921338966,
+            -0.996194698400954,
+            0.0
+          ],
+          [
+            0.0,
+            0.996194698400954,
+            -0.08715573921338966,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.04349999874830246,
+            -0.001541999983601272,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -6.380242112413725e-09,
+            -0.08715570707908643,
+            -0.9961947012123407,
+            0.0
+          ],
+          [
+            -2.7856695422601163e-10,
+            0.9961947012123405,
+            -0.08715570707908642,
+            0.0
+          ],
+          [
+            1.0,
+            -2.785675856653569e-10,
+            -6.380242112413725e-09,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0435,
+            -0.0015419,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_1",
+        "translation_max_abs_error_m": 8.046626906454968e-11,
+        "rotation_matrix_max_abs_error": 7.320510375663503e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.01640000008046627,
+            0.0,
+            -3.641531538637615e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510375663503e-08,
+            0.9999999999999976,
+            -1.6653345369377348e-16,
+            0.0
+          ],
+          [
+            -2.6794896468285145e-08,
+            -2.4424906541753444e-15,
+            -0.9999999999999998,
+            0.0
+          ],
+          [
+            -0.9999999999999971,
+            -7.320510347907927e-08,
+            2.6794896301751692e-08,
+            0.0
+          ],
+          [
+            -0.0164,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_2",
+        "translation_max_abs_error_m": 1.4007091528323024e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05400000140070915,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.054,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_3",
+        "translation_max_abs_error_m": 1.8239021334909289e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03840000182390213,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0384,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_3_tip",
+        "translation_max_abs_error_m": 6.526708618004307e-10,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.02669999934732914,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0267,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_13",
+        "translation_max_abs_error_m": 1.138448717241669e-09,
+        "rotation_matrix_max_abs_error": 9.999999999999984e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.027000000700354576,
+            -0.004999999888241291,
+            0.039900001138448715,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.0,
+            -0.9999999999999997,
+            0.0
+          ],
+          [
+            9.99999999999998e-08,
+            0.999999999999995,
+            2.67948965225393e-15,
+            0.0
+          ],
+          [
+            0.9999999999999946,
+            -9.999999999999984e-08,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            -0.027,
+            -0.005,
+            0.0399,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_14",
+        "translation_max_abs_error_m": 2.652406697056797e-10,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.01769999973475933,
+            0.0,
+            -3.9301894482777945e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            0.9999999999999973,
+            5.551115123125783e-17,
+            0.0
+          ],
+          [
+            7.320510347907927e-08,
+            5.329070518200751e-15,
+            -0.9999999999999973,
+            0.0
+          ],
+          [
+            -0.9999999999999947,
+            -7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            -0.0177,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_15",
+        "translation_max_abs_error_m": 1.633167268089153e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05139999836683273,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0514,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_15_tip",
+        "translation_max_abs_error_m": 7.867813137107937e-10,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.04230000078678131,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0423,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_5",
+        "translation_max_abs_error_m": 8.046626906454968e-11,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.01640000008046627,
+            0.0,
+            -3.641531538637615e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            0.9999999999999973,
+            5.551115123125783e-17,
+            0.0
+          ],
+          [
+            7.320510347907927e-08,
+            5.329070518200751e-15,
+            -0.9999999999999973,
+            0.0
+          ],
+          [
+            -0.9999999999999947,
+            -7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            -0.0164,
+            0.0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_6",
+        "translation_max_abs_error_m": 1.4007091528323024e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05400000140070915,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.054,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_7",
+        "translation_max_abs_error_m": 1.8239021334909289e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03840000182390213,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0384,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_7_tip",
+        "translation_max_abs_error_m": 1.0065267086120655e-07,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.02669999934732914,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0267001,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_9",
+        "translation_max_abs_error_m": 8.046626906454968e-11,
+        "rotation_matrix_max_abs_error": 7.320510375663503e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.01640000008046627,
+            0.0,
+            -3.641531538637615e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510375663503e-08,
+            0.9999999999999976,
+            -1.6653345369377348e-16,
+            0.0
+          ],
+          [
+            -2.6794896468285145e-08,
+            -2.4424906541753444e-15,
+            -0.9999999999999998,
+            0.0
+          ],
+          [
+            -0.9999999999999971,
+            -7.320510347907927e-08,
+            2.6794896301751692e-08,
+            0.0
+          ],
+          [
+            -0.0164,
+            0.0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_10",
+        "translation_max_abs_error_m": 1.4007091528323024e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05400000140070915,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.054,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_11",
+        "translation_max_abs_error_m": 1.8239021334909289e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03840000182390213,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0384,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "left_hand_joint_11_tip",
+        "translation_max_abs_error_m": 6.526708618004307e-10,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.02669999934732914,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0267,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "pan_motor_joint",
+        "translation_max_abs_error_m": 4.1723251242853365e-10,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.04800000041723251,
+            0.0,
+            -0.01360000018030406,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            0.9999999999999973,
+            -5.551115123125783e-17,
+            0.0
+          ],
+          [
+            7.320510347907927e-08,
+            5.329070518200751e-15,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            0.9999999999999947,
+            7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            0.048,
+            0.0,
+            -0.0136,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "pan_joint",
+        "translation_max_abs_error_m": 1.2218952169518182e-09,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03799999877810478,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -5.551115123125783e-17,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            0.9999999999999947,
+            -7.320510353459042e-08,
+            7.320510347907927e-08,
+            0.0
+          ],
+          [
+            7.320510347907927e-08,
+            0.9999999999999973,
+            5.329070518200751e-15,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.038,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "tilt_joint",
+        "translation_max_abs_error_m": 8.64267348660297e-10,
+        "rotation_matrix_max_abs_error": 8.81883905335095e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            6.541724460541102e-07,
+            0.9999996830022411,
+            -0.0007962380232889865,
+            0.0
+          ],
+          [
+            -0.0007962380232888766,
+            0.0007962382917604538,
+            0.9999993660045956,
+            0.0
+          ],
+          [
+            0.999999683002241,
+            -2.0177041580658316e-08,
+            0.0007962382917603585,
+            0.0
+          ],
+          [
+            0.02800000086426735,
+            0.01899999938905239,
+            -6.217249129806779e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            6.26794697700106e-07,
+            0.9999996830326006,
+            -0.0007961999158768718,
+            0.0
+          ],
+          [
+            -0.0007963262116794101,
+            0.0007962001625603232,
+            0.9999993659647322,
+            0.0
+          ],
+          [
+            0.9999996829320358,
+            7.240562316379595e-09,
+            0.0007963264583237262,
+            0.0
+          ],
+          [
+            0.028,
+            0.019,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "camera_bracket_joint",
+        "translation_max_abs_error_m": 6.109476084759091e-10,
+        "rotation_matrix_max_abs_error": 7.125743930059669e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0835454089353773e-08,
+            -0.999999683009895,
+            -0.0007962286795886175,
+            0.0
+          ],
+          [
+            0.999999683009895,
+            6.448155571714409e-07,
+            -0.0007962284185650259,
+            0.0
+          ],
+          [
+            0.0007962286795888396,
+            -0.0007962284185648039,
+            0.9999993660198969,
+            0.0
+          ],
+          [
+            -0.019999999552965164,
+            0.01899999938905239,
+            0.0015000000130385204,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794887975079007e-08,
+            -0.9999996829531715,
+            -0.0007962999156913734,
+            0.0
+          ],
+          [
+            0.9999996829531544,
+            6.608884437486751e-07,
+            -0.000796299663227011,
+            0.0
+          ],
+          [
+            0.0007962999370281402,
+            -0.0007962996418902368,
+            0.9999993659064442,
+            0.0
+          ],
+          [
+            -0.02,
+            0.019,
+            0.0015,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_1",
+        "translation_max_abs_error_m": 6.027221666204952e-09,
+        "rotation_matrix_max_abs_error": 1.4641020703104572e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            7.239980564685734e-06,
+            -0.9999999999737915,
+            0.0
+          ],
+          [
+            0.0,
+            -0.9999999999737916,
+            -7.239980564685734e-06,
+            0.0
+          ],
+          [
+            -1.0000000000000002,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.15643000602722168,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -5.293543381412746e-13,
+            7.2267948965272154e-06,
+            -0.9999999999738869,
+            0.0
+          ],
+          [
+            1.4641020703104445e-07,
+            -0.999999999973876,
+            -7.226794896527215e-06,
+            0.0
+          ],
+          [
+            -0.9999999999999893,
+            -1.4641020703104572e-07,
+            -5.289102489314246e-13,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.15643,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_2",
+        "translation_max_abs_error_m": 5.912780820516161e-10,
+        "rotation_matrix_max_abs_error": 1.0307358278005552e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.12838000059127808,
+            0.005375000182539225,
+            2.8506086511565626e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -3.473205103743382e-06,
+            -0.9999999999939685,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999939685,
+            -3.473205103743382e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.12838,
+            0.005375,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_3",
+        "translation_max_abs_error_m": 2.0000119209289194e-05,
+        "rotation_matrix_max_abs_error": 9.500307345589043e-05,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0063749998807907104,
+            -0.21038000285625458,
+            1.415534329927295e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            9.142679476936699e-05,
+            0.9999999958205705,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999958205705,
+            9.142679476936699e-05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.006395,
+            -0.2103794,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_4",
+        "translation_max_abs_error_m": 3.989988079071069e-05,
+        "rotation_matrix_max_abs_error": 9.470307345715856e-05,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.21038000285625458,
+            0.0063749998807907104,
+            4.6713744618344006e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            9.112679477063512e-05,
+            -0.9999999958479536,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999958479536,
+            9.112679477063512e-05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.2103813,
+            0.0063351,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_5",
+        "translation_max_abs_error_m": 0.00016370011920928927,
+        "rotation_matrix_max_abs_error": 0.0007853029939649536,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0063749998807907104,
+            -0.20843000710010529,
+            1.415534329927295e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.0007817267152784302,
+            0.9999996944516246,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999996944516246,
+            0.0007817267152784302,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0065387,
+            -0.2084249,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_6",
+        "translation_max_abs_error_m": 0.00024684999414086343,
+        "rotation_matrix_max_abs_error": 0.000785102994025566,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            -0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            0.9999999999936051,
+            -3.5762786865234375e-06,
+            -2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.10593000054359436,
+            0.00017504999414086342,
+            2.352118512041076e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.0007815267153390426,
+            -0.99999969460795,
+            -0.0,
+            0.0
+          ],
+          [
+            0.99999969460795,
+            0.0007815267153390426,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.1059351,
+            -7.18e-05,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_joint_7",
+        "translation_max_abs_error_m": 8.315000585913657e-05,
+        "rotation_matrix_max_abs_error": 0.000785102994025566,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -3.5762786865234375e-06,
+            0.9999999999936051,
+            7.940933880509066e-22,
+            0.0
+          ],
+          [
+            -0.9999999999936051,
+            -3.5762786865234375e-06,
+            2.2204460492361136e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.00017504999414086342,
+            -0.10593000054359436,
+            3.8868906791137063e-20,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.0007815267153390426,
+            0.99999969460795,
+            0.0,
+            0.0
+          ],
+          [
+            -0.99999969460795,
+            0.0007815267153390426,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0002582,
+            -0.1059299,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_end_effector",
+        "translation_max_abs_error_m": 0.0001315,
+        "rotation_matrix_max_abs_error": 0.0007849873421877806,
+        "within_1e_5_position_and_rotation_tolerance": false,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.9999999999999963,
+            -8.742277974146479e-08,
+            8.135128085091684e-31,
+            0.0
+          ],
+          [
+            -8.742277974146479e-08,
+            -0.9999999999999964,
+            1.941175658914158e-23,
+            0.0
+          ],
+          [
+            -4.440892098500626e-16,
+            0.0,
+            -1.0000000000000002,
+            0.0
+          ],
+          [
+            -0.061524998396635056,
+            0.0,
+            1.3661293961994016e-17,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.9999996919660108,
+            0.0007848999194080391,
+            8.346139289560677e-21,
+            0.0
+          ],
+          [
+            0.0007848999194080382,
+            -0.9999996919660099,
+            -4.6410207131640805e-08,
+            0.0
+          ],
+          [
+            -3.642736782898912e-11,
+            4.641019283571956e-08,
+            -0.9999999999999991,
+            0.0
+          ],
+          [
+            -0.0615252,
+            -0.0001315,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_camera_module",
+        "translation_max_abs_error_m": 1.3554096248147296e-09,
+        "rotation_matrix_max_abs_error": 7.661670166414602e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -8.742277635143111e-08,
+            1.57852960400897e-24,
+            -0.9999999999999967,
+            0.0
+          ],
+          [
+            -8.742277657347537e-08,
+            -0.9999999999999967,
+            7.642741842825565e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999923,
+            8.742277657347571e-08,
+            8.742277635143076e-08,
+            0.0
+          ],
+          [
+            0.0030499999411404133,
+            0.05638999864459038,
+            6.772360319518918e-19,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896079707087e-08,
+            2.1977381547256094e-17,
+            -1.0,
+            0.0
+          ],
+          [
+            -8.535897932149356e-07,
+            -0.9999999999996363,
+            -2.2893827468109345e-14,
+            0.0
+          ],
+          [
+            -0.9999999999996356,
+            8.535897932149358e-07,
+            -2.67948967458409e-08,
+            0.0
+          ],
+          [
+            0.00305,
+            0.05639,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_color_module",
+        "translation_max_abs_error_m": 1.3554096248147296e-09,
+        "rotation_matrix_max_abs_error": 7.661670166414602e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -8.742277635143111e-08,
+            1.57852960400897e-24,
+            -0.9999999999999967,
+            0.0
+          ],
+          [
+            -8.742277657347537e-08,
+            -0.9999999999999967,
+            7.642741842825565e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999923,
+            8.742277657347571e-08,
+            8.742277635143076e-08,
+            0.0
+          ],
+          [
+            0.0030499999411404133,
+            0.05638999864459038,
+            6.772360319518918e-19,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896079707087e-08,
+            2.1977381547256094e-17,
+            -1.0,
+            0.0
+          ],
+          [
+            -8.535897932149356e-07,
+            -0.9999999999996363,
+            -2.2893827468109345e-14,
+            0.0
+          ],
+          [
+            -0.9999999999996356,
+            8.535897932149358e-07,
+            -2.67948967458409e-08,
+            0.0
+          ],
+          [
+            0.00305,
+            0.05639,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_depth_module",
+        "translation_max_abs_error_m": 3.576278717609682e-10,
+        "rotation_matrix_max_abs_error": 7.661670166414602e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -8.742277635143111e-08,
+            1.57852960400897e-24,
+            -0.9999999999999967,
+            0.0
+          ],
+          [
+            -8.742277657347537e-08,
+            -0.9999999999999967,
+            7.642741842825565e-15,
+            0.0
+          ],
+          [
+            -0.9999999999999923,
+            8.742277657347571e-08,
+            8.742277635143076e-08,
+            0.0
+          ],
+          [
+            0.003049999941140407,
+            0.06599999964237213,
+            0.027499999850988388,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896079707087e-08,
+            2.1977381547256094e-17,
+            -1.0,
+            0.0
+          ],
+          [
+            -8.535897932149356e-07,
+            -0.9999999999996363,
+            -2.2893827468109345e-14,
+            0.0
+          ],
+          [
+            -0.9999999999996356,
+            8.535897932149358e-07,
+            -2.67948967458409e-08,
+            0.0
+          ],
+          [
+            0.00305,
+            0.066,
+            0.0275,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_tool_frame_joint",
+        "translation_max_abs_error_m": 0.0,
+        "rotation_matrix_max_abs_error": 6.995615121307733e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.9999999999997553,
+            -6.995615121307733e-07,
+            -0.0,
+            0.0
+          ],
+          [
+            6.995615121307733e-07,
+            0.9999999999997553,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_tool_frame_to_right_hand_root_joint",
+        "translation_max_abs_error_m": 2.2351741811588166e-10,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            -1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            -0.009999999776482582,
+            -0.009999999776482582,
+            -2.2204459996194763e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            5.551115123125783e-17,
+            0.0
+          ],
+          [
+            -7.320510347907927e-08,
+            5.329070518200751e-15,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            -0.9999999999999947,
+            7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            -0.01,
+            -0.01,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_root_to_base",
+        "translation_max_abs_error_m": 1.1920928966180355e-09,
+        "rotation_matrix_max_abs_error": 2.9889841074510853e-07,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0949999988079071,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            0.9999999999999504,
+            9.989488049571739e-08,
+            -2.9889841074510853e-07,
+            0.0
+          ],
+          [
+            -9.9894910275808e-08,
+            0.99999999999999,
+            -9.96328035991553e-08,
+            0.0
+          ],
+          [
+            2.988984007922985e-07,
+            9.963283345758028e-08,
+            0.9999999999999504,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.095,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_0",
+        "translation_max_abs_error_m": 9.99836012721949e-08,
+        "rotation_matrix_max_abs_error": 3.2134303246111884e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.0,
+            0.08715573921338966,
+            0.996194698400954,
+            0.0
+          ],
+          [
+            0.0,
+            0.996194698400954,
+            -0.08715573921338966,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.04349999874830246,
+            -0.001541999983601272,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -6.380242112413725e-09,
+            0.08715570707908643,
+            0.9961947012123407,
+            0.0
+          ],
+          [
+            2.7856695422601163e-10,
+            0.9961947012123405,
+            -0.08715570707908642,
+            0.0
+          ],
+          [
+            -1.0,
+            -2.785675856653569e-10,
+            -6.380242112413725e-09,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0435,
+            -0.0015419,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_12",
+        "translation_max_abs_error_m": 9.88262653378591e-08,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -0.08715569364931847,
+            -0.9961947023872927,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.9961947023872927,
+            0.08715569364931819,
+            0.0
+          ],
+          [
+            -0.018200000748038292,
+            0.019332999363541603,
+            -0.045986998826265335,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -6.380242556502935e-09,
+            -0.08715570707908665,
+            -0.9961947012123407,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            -7.292653619872524e-08,
+            -0.996194701212338,
+            0.08715570707908682,
+            0.0
+          ],
+          [
+            -0.0182,
+            0.019333,
+            -0.0459869,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_4",
+        "translation_max_abs_error_m": 1.0002495944504922e-07,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.000699999975040555,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            0.0,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.9999999999999973,
+            -0.0,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0007001,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_8",
+        "translation_max_abs_error_m": 9.99836012721949e-08,
+        "rotation_matrix_max_abs_error": 3.2134303246111884e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            0.0,
+            -0.08715573921338966,
+            0.996194698400954,
+            0.0
+          ],
+          [
+            0.0,
+            0.996194698400954,
+            0.08715573921338966,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.04349999874830246,
+            -0.001541999983601272,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -6.380242112413725e-09,
+            -0.08715570707908643,
+            0.9961947012123407,
+            0.0
+          ],
+          [
+            -2.7856695422601163e-10,
+            0.9961947012123405,
+            0.08715570707908642,
+            0.0
+          ],
+          [
+            -1.0,
+            2.785675856653569e-10,
+            -6.380242112413725e-09,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0435,
+            -0.0015419,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_1",
+        "translation_max_abs_error_m": 8.046626906454968e-11,
+        "rotation_matrix_max_abs_error": 7.320510375663503e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.01640000008046627,
+            0.0,
+            -3.641531538637615e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510375663503e-08,
+            0.9999999999999976,
+            1.6653345369377348e-16,
+            0.0
+          ],
+          [
+            -2.6794896468285145e-08,
+            -2.4424906541753444e-15,
+            0.9999999999999998,
+            0.0
+          ],
+          [
+            0.9999999999999971,
+            7.320510347907927e-08,
+            2.6794896301751692e-08,
+            0.0
+          ],
+          [
+            0.0164,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_2",
+        "translation_max_abs_error_m": 1.4007091528323024e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05400000140070915,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.054,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_3",
+        "translation_max_abs_error_m": 1.8239021334909289e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03840000182390213,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0384,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_3_tip",
+        "translation_max_abs_error_m": 6.526708618004307e-10,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.02669999934732914,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0267,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_13",
+        "translation_max_abs_error_m": 4.1885233545424505e-09,
+        "rotation_matrix_max_abs_error": 9.999999999999984e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            8.742277679552026e-08,
+            0.0,
+            -0.999999999999996,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.999999999999996,
+            0.0,
+            8.742277679552026e-08,
+            0.0
+          ],
+          [
+            0.027000004188523354,
+            0.004999999888241291,
+            -0.039899998778033526,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.0,
+            -0.9999999999999997,
+            0.0
+          ],
+          [
+            9.99999999999998e-08,
+            0.999999999999995,
+            2.67948965225393e-15,
+            0.0
+          ],
+          [
+            0.9999999999999946,
+            -9.999999999999984e-08,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            0.027,
+            0.005,
+            -0.0399,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_14",
+        "translation_max_abs_error_m": 2.652406697056797e-10,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.01769999973475933,
+            0.0,
+            -3.9301894482777945e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            0.9999999999999973,
+            -5.551115123125783e-17,
+            0.0
+          ],
+          [
+            7.320510347907927e-08,
+            5.329070518200751e-15,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            0.9999999999999947,
+            7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            0.0177,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_15",
+        "translation_max_abs_error_m": 1.633167268089153e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05139999836683273,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0514,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_15_tip",
+        "translation_max_abs_error_m": 7.867813137107937e-10,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.04230000078678131,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0423,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_5",
+        "translation_max_abs_error_m": 8.046626906454968e-11,
+        "rotation_matrix_max_abs_error": 7.320510353459042e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.01640000008046627,
+            0.0,
+            -3.641531538637615e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            0.9999999999999973,
+            -5.551115123125783e-17,
+            0.0
+          ],
+          [
+            7.320510347907927e-08,
+            5.329070518200751e-15,
+            0.9999999999999973,
+            0.0
+          ],
+          [
+            0.9999999999999947,
+            7.320510347907927e-08,
+            -7.320510353459042e-08,
+            0.0
+          ],
+          [
+            0.0164,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_6",
+        "translation_max_abs_error_m": 1.4007091528323024e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05400000140070915,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.054,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_7",
+        "translation_max_abs_error_m": 1.8239021334909289e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03840000182390213,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0384,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_7_tip",
+        "translation_max_abs_error_m": 1.0065267086120655e-07,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.02669999934732914,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0267001,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_9",
+        "translation_max_abs_error_m": 8.046626906454968e-11,
+        "rotation_matrix_max_abs_error": 2.67948966348186e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            4.930380657631324e-32,
+            1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            2.220446049250313e-16,
+            -2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.01640000008046627,
+            0.0,
+            -3.641531538637615e-18,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            2.6794896412773994e-08,
+            0.9999999999999996,
+            5.551115123125783e-17,
+            0.0
+          ],
+          [
+            -2.6794896301751692e-08,
+            6.661338147750939e-16,
+            0.9999999999999996,
+            0.0
+          ],
+          [
+            0.9999999999999993,
+            -2.6794896301751692e-08,
+            2.6794896412773994e-08,
+            0.0
+          ],
+          [
+            0.0164,
+            -0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_10",
+        "translation_max_abs_error_m": 1.4007091528323024e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.05400000140070915,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.054,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_11",
+        "translation_max_abs_error_m": 1.8239021334909289e-09,
+        "rotation_matrix_max_abs_error": 0.0,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.03840000182390213,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0384,
+            1.0
+          ]
+        ]
+      },
+      {
+        "joint_name": "right_hand_joint_11_tip",
+        "translation_max_abs_error_m": 6.526708618004307e-10,
+        "rotation_matrix_max_abs_error": 7.320510331254582e-08,
+        "within_1e_5_position_and_rotation_tolerance": true,
+        "usd_converted_joint_origin_row_matrix": [
+          [
+            -2.220446049250313e-16,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.02669999934732914,
+            1.0
+          ]
+        ],
+        "reference_urdf_origin_row_matrix": [
+          [
+            -7.320510353459042e-08,
+            -0.9999999999999973,
+            -0.0,
+            0.0
+          ],
+          [
+            0.9999999999999973,
+            -7.320510353459042e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0267,
+            1.0
+          ]
+        ]
+      }
+    ]
+  },
+  "planning_proxy_urdf_sha256": "384a8751fcbee3a7c1d377905e1bdf8755e9117fde0f2787584909f03c560ff4",
+  "planning_proxy_changes": {
+    "continuous_to_experimentally_bounded_revolute": 8,
+    "effort_source": "original USD authored drive maxForce where available; zero placeholder only if unavailable",
+    "purpose": "cuRobo parser input only; not validated dynamics or hardware control model"
+  }
+}

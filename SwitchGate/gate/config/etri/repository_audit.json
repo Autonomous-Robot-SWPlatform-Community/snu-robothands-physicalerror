@@ -1,0 +1,2138 @@
+{
+  "schema_version": 1,
+  "remote_reference_status": "local_extracted_repository_inspected",
+  "remote_commit_verified": false,
+  "repository_workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main",
+  "source_execution_performed": false,
+  "checkpoint_deserialization_performed": false,
+  "source_files": [
+    {
+      "repository_relative_path": "README.md",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/README.md",
+      "size_bytes": 7234,
+      "sha256": "72cb833ca7822d41b2eff0cc101b0cc381cafa598dc40de1716b086ac3caacf2",
+      "role": "repository_overview"
+    },
+    {
+      "repository_relative_path": "ckpt/README.md",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/ckpt/README.md",
+      "size_bytes": 12603,
+      "sha256": "a99926055db80ed9f8e4654306185ad41e52404f259a3013facc9406b34d9596",
+      "role": "checkpoint_documentation"
+    },
+    {
+      "repository_relative_path": "launch.sh",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/launch.sh",
+      "size_bytes": 15224,
+      "sha256": "b679a2f665f55ad25489fbfcb493bbccf5f46665c5e973fc6e88a6ec994bcff4",
+      "role": "application_launcher"
+    },
+    {
+      "repository_relative_path": "config.yaml",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/config.yaml",
+      "size_bytes": 51,
+      "sha256": "a0f45bb72320dd295d9ea7252f0610585e8e6931e34f61ab22d688d596109f7e",
+      "role": "root_configuration"
+    },
+    {
+      "repository_relative_path": "config/topic.yaml",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/config/topic.yaml",
+      "size_bytes": 2756,
+      "sha256": "01e3d6cfca800c07d523311cbdd8113f8b0e8fc114de2634ee743208c78bc620",
+      "role": "topic_and_named_joint_mapping"
+    },
+    {
+      "repository_relative_path": "teleop/cfg/config.yaml",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/cfg/config.yaml",
+      "size_bytes": 488,
+      "sha256": "702c4283f89bbb74605fbec4c47f76b8d8344223661100ee060d24ecee1d36ec",
+      "role": "teleoperation_dimensions_and_control_configuration"
+    },
+    {
+      "repository_relative_path": "teleop/cfg/allegro_hand.yml",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/cfg/allegro_hand.yml",
+      "size_bytes": 1376,
+      "sha256": "d620f47c706b5faf63ac8800d6d3045607c99f77627db128035dab588fdcc100",
+      "role": "hand_retargeting_configuration"
+    },
+    {
+      "repository_relative_path": "teleop/teleoperation.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/teleoperation.py",
+      "size_bytes": 45148,
+      "sha256": "bb539fb0787146280ac8f489cf74b085a86bc774c9e9a37b523dfde8accf1524",
+      "role": "teleoperation_state_and_ik_integration"
+    },
+    {
+      "repository_relative_path": "teleop/teleop_ros.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/teleop_ros.py",
+      "size_bytes": 8185,
+      "sha256": "ed698db4e81401cf200516ae1a3f75f329d878c27f4eb61fb626c330efb0dd3a",
+      "role": "teleoperation_command_adapter"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/evaluation.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/evaluation.py",
+      "size_bytes": 26055,
+      "sha256": "c253988b64005b6e15b11d7739a8aa5d73c3962d2839127dc5be0f8b0b5c163d",
+      "role": "act_inference_implementation"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/benchmark_inference.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/benchmark_inference.py",
+      "size_bytes": 6472,
+      "sha256": "161133df5f038ec03a8bc21b32aedc81e391da652dc5d8151835874559dd686c",
+      "role": "act_benchmark_implementation"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/policy.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/policy.py",
+      "size_bytes": 11434,
+      "sha256": "a465f5a100e6549930fcfaede9facef1f7a79f55f9ca0874d2020c2563fefbaa",
+      "role": "act_policy_definition"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/detr/models/detr_vae.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/detr/models/detr_vae.py",
+      "size_bytes": 14623,
+      "sha256": "4f0882ad5998431e07c3b15baccdf8a2afc547852232c4fb72093e74a8b3311c",
+      "role": "act_vae_model"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/detr/models/transformer.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/detr/models/transformer.py",
+      "size_bytes": 12989,
+      "sha256": "c6d2a1e7138e6ca62db7cc61bfc99857fb2a3a9375ba7b304310ca264f357ee2",
+      "role": "act_transformer_model"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/detr/models/backbone.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/detr/models/backbone.py",
+      "size_bytes": 4583,
+      "sha256": "dec9770e496e2deb56f694e622a15d01ea3bdea977c2446fb3c41bc18cf4ed55",
+      "role": "act_image_backbone"
+    },
+    {
+      "repository_relative_path": "act-plus-plus/detr/models/position_encoding.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/act-plus-plus/detr/models/position_encoding.py",
+      "size_bytes": 3390,
+      "sha256": "5a8f62c66fc7ec66e862bdfe96e122098b93a688fbed514460990c74fa307151",
+      "role": "act_position_encoding"
+    },
+    {
+      "repository_relative_path": "run_etri_dualarm_robot.sh",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/run_etri_dualarm_robot.sh",
+      "size_bytes": 2500,
+      "sha256": "7deed65c51bc8759c65c88a14b1051eed47ea6be34361bff6a3a42c0146184e5",
+      "role": "hardware_launch_script_not_executed"
+    },
+    {
+      "repository_relative_path": "run_all_msg_converter.sh",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/run_all_msg_converter.sh",
+      "size_bytes": 760,
+      "sha256": "5bf4599b2336e7ae8b0793791b7eb5a11eef756cfe1854d5af2c5e2bb44ca269",
+      "role": "command_converter_launcher_not_executed"
+    },
+    {
+      "repository_relative_path": "teleop/assets/isaacsim/usd/open_usd.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/isaacsim/usd/open_usd.py",
+      "size_bytes": 3153,
+      "sha256": "145ec924c2afec9112b758ebdcc0e0ece576f274172586c766bf2d1f7cd28018",
+      "role": "isaac_scene_loader_not_executed"
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+      "size_bytes": 13916,
+      "sha256": "fbe6e96ea6fb9c92b056a2ae35141806fc71a06c40b95947fa13608fe3c47494",
+      "role": "active_pinocchio_ik"
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+      "size_bytes": 15127,
+      "sha256": "43d13fc6ea247c4ef01f5c0a51d63a8a502001273d494d2ff97df817218ff362",
+      "role": "active_ik_single_arm_model"
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/config/joint_limits.yaml",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/config/joint_limits.yaml",
+      "size_bytes": 367,
+      "sha256": "22a795460ad61a70dd1ca4e3805cec77457b8314b155e7c3a2fea8820f6e02a0",
+      "role": "prototype_joint_limit_configuration"
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/arms/gen3/7dof/config/joint_limits.yaml",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/arms/gen3/7dof/config/joint_limits.yaml",
+      "size_bytes": 367,
+      "sha256": "22a795460ad61a70dd1ca4e3805cec77457b8314b155e7c3a2fea8820f6e02a0",
+      "role": "generic_kinova_gen3_joint_limits"
+    },
+    {
+      "repository_relative_path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "size_bytes": 4501,
+      "sha256": "5e97d32dc13d97af2bc341318f85613ba8d63b110fe25eaf12e84c9f3fe53c7c",
+      "role": "left_arm_pd_velocity_clamp"
+    },
+    {
+      "repository_relative_path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "size_bytes": 4623,
+      "sha256": "cbd2089fe6a66a91a5540506c00e5b752f715e4aeff22b6be1135b747c87d04a",
+      "role": "right_arm_pd_velocity_clamp"
+    }
+  ],
+  "missing_relevant_source_files": [],
+  "reference_urdf": {
+    "robot_name": "etri_dualarm_robot",
+    "link_count": 82,
+    "joint_count": 81,
+    "movable_joint_count": 50,
+    "joint_type_counts": {
+      "fixed": 31,
+      "prismatic": 2,
+      "revolute": 40,
+      "continuous": 8
+    },
+    "workspace_relative_path": "../robot_joint_visualizer/etri_dualarm_robot.urdf",
+    "sha256": "99f1156f2b2640eed46d5fa8afc6c626563a0b9da98686c6b10b8f3e9fdcc351"
+  },
+  "reference_urdf_identical_repository_paths": [],
+  "reference_urdf_identity_with_selected_usd_verified": false,
+  "repository_urdf_inventory": [
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/allegro_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/allegro_hand_left.urdf",
+      "size_bytes": 16521,
+      "sha256": "a36fbc3c2926b04f37a04425548d6c9af303cf112a8685854a7e0e96a6c9ab1b",
+      "robot_name": "allegro_left",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/allegro_hand_left_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/allegro_hand_left_glb.urdf",
+      "size_bytes": 16521,
+      "sha256": "862c6975bfae81bf2c433770f1e81f03f2bbadd23001d040633609ac0b6617fb",
+      "robot_name": "allegro_left",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/allegro_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/allegro_hand_right.urdf",
+      "size_bytes": 16466,
+      "sha256": "b7574d9fea40364c348fc6b26385b41b0cec77746ad18e554cfc2aa93673a0f7",
+      "robot_name": "allegro_right",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/allegro_hand_right_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/allegro_hand_right_glb.urdf",
+      "size_bytes": 16466,
+      "sha256": "9efbf7daa25f1d774929fe309b5b6935751251a40e3dc5b5fcbfc1196f0b153e",
+      "robot_name": "allegro_right",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/variation/allegro_hand_right_fsr.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/variation/allegro_hand_right_fsr.urdf",
+      "size_bytes": 25342,
+      "sha256": "effa52d8ae3dff4f4fa8fbcdeac91b94e619fa0aba290f3216bfd96660f5253b",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/variation/allegro_hand_right_fsr_cylinder.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/variation/allegro_hand_right_fsr_cylinder.urdf",
+      "size_bytes": 25021,
+      "sha256": "542d6c174551a336b09b2affd8a7b83ffe7b9d9a008c6a990ce4697ff4166a18",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/variation/allegro_hand_right_fsr_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/variation/allegro_hand_right_fsr_glb.urdf",
+      "size_bytes": 25342,
+      "sha256": "2b0869bd55704c82cbdfc891b11b1254488b479f6a278d682f1f0a3d07fef1dd",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/allegro_hand/variation/allegro_hand_right_fsr_simple.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/allegro_hand/variation/allegro_hand_right_fsr_simple.urdf",
+      "size_bytes": 25252,
+      "sha256": "55e926b8e0741dfa9c7e3401db44320cb21599d297b5291f1979caf6f77b0f91",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/h1_inspire/urdf/h1_inspire.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/h1_inspire/urdf/h1_inspire.urdf",
+      "size_bytes": 68148,
+      "sha256": "c2462b9cc8dc7dc0f7f57e3fe3e04fb95c27515660b5f072682636959bd427c5",
+      "robot_name": "h1",
+      "link_count": 65,
+      "joint_count": 64,
+      "movable_joint_count": 51,
+      "joint_type_counts": {
+        "revolute": 51,
+        "fixed": 13
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/h1_inspire/urdf/h1_inspire_fixed_torso.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/h1_inspire/urdf/h1_inspire_fixed_torso.urdf",
+      "size_bytes": 68702,
+      "sha256": "f81650025e19b696677d8d2e9718dfd543d9ea9dd961944c1fc998ee4e4fe735",
+      "robot_name": "h1",
+      "link_count": 61,
+      "joint_count": 60,
+      "movable_joint_count": 50,
+      "joint_type_counts": {
+        "revolute": 50,
+        "fixed": 10
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/h1_inspire/urdf/h1_inspire_nolimit.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/h1_inspire/urdf/h1_inspire_nolimit.urdf",
+      "size_bytes": 68834,
+      "sha256": "4f5c786e7664d6cd4338104cff9aa19af879c7203e4bab28a4314667ecedcf25",
+      "robot_name": "h1",
+      "link_count": 61,
+      "joint_count": 60,
+      "movable_joint_count": 51,
+      "joint_type_counts": {
+        "revolute": 51,
+        "fixed": 9
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/inspire_hand/inspire_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/inspire_hand/inspire_hand_left.urdf",
+      "size_bytes": 18982,
+      "sha256": "a1eb31573bb08264fb01fda5f514b09e39b478c6462e7ae3217f92364fe4bc97",
+      "robot_name": "h1",
+      "link_count": 18,
+      "joint_count": 17,
+      "movable_joint_count": 12,
+      "joint_type_counts": {
+        "revolute": 12,
+        "fixed": 5
+      }
+    },
+    {
+      "repository_relative_path": "teleop/assets/inspire_hand/inspire_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/inspire_hand/inspire_hand_right.urdf",
+      "size_bytes": 17843,
+      "sha256": "810aa933c93a89e21ccf3f169752aaa5e2c7e2e25a074dfea29eb63f0c70b01e",
+      "robot_name": "h1",
+      "link_count": 18,
+      "joint_count": 17,
+      "movable_joint_count": 12,
+      "joint_type_counts": {
+        "revolute": 12,
+        "fixed": 5
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/iiwa14/iiwa14.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/iiwa14/iiwa14.urdf",
+      "size_bytes": 7189,
+      "sha256": "6d7b1dadcbda8935ccea069ab5c74e0031962f30b7abebd10c5dd8585ed0ebc1",
+      "robot_name": "iiwa14",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7,
+        "fixed": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/iiwa14/iiwa14_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/iiwa14/iiwa14_glb.urdf",
+      "size_bytes": 7189,
+      "sha256": "d27245d09a481527d684a9532bb21e982ce8c098bc585ff1baca7300ab7ad2a1",
+      "robot_name": "iiwa14",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7,
+        "fixed": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/iiwa7/iiwa7.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/iiwa7/iiwa7.urdf",
+      "size_bytes": 7193,
+      "sha256": "3ad6a56b5e6b6188d4ef3f013304f1566b0ab3458a72b28259552488330f7aa9",
+      "robot_name": "iiwa7",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7,
+        "fixed": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/iiwa7/iiwa7_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/iiwa7/iiwa7_glb.urdf",
+      "size_bytes": 7193,
+      "sha256": "b09ad5cea0bd84f2bab5652d588667ec5650c5802502d2282ffb9b5dc4e5e35a",
+      "robot_name": "iiwa7",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7,
+        "fixed": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/rm75/rm75.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/rm75/rm75.urdf",
+      "size_bytes": 7122,
+      "sha256": "41b9bd92a4a14392f9d52f88c2075b2cebe9c4039dee52c5581e36753dd4b69b",
+      "robot_name": "rm75",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "fixed": 2,
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/rm75/rm75_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/rm75/rm75_glb.urdf",
+      "size_bytes": 7122,
+      "sha256": "0d88cc622029cf0d82164a110276ff7d4aa280984a703ef1354fec9df307102d",
+      "robot_name": "rm75",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "fixed": 2,
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/ur10e/ur10e.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/ur10e/ur10e.urdf",
+      "size_bytes": 9322,
+      "sha256": "2a7b0892a021acc2acc546afcfbddc5f2835a0e179b9536702f5b954b841b6ba",
+      "robot_name": "ur10e_robot",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 6,
+      "joint_type_counts": {
+        "fixed": 3,
+        "revolute": 6
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/ur10e/ur10e_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/ur10e/ur10e_glb.urdf",
+      "size_bytes": 9322,
+      "sha256": "2a48eb815ceb7a40a5876335b7ffdcdeb6c93d5da45cd6ab7e358c66bd0a7728",
+      "robot_name": "ur10e_robot",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 6,
+      "joint_type_counts": {
+        "fixed": 3,
+        "revolute": 6
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/ur5e/ur5e.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/ur5e/ur5e.urdf",
+      "size_bytes": 9310,
+      "sha256": "875f96534563f2e3acb5c7b29b0d756cdf0149b6b3da39643eae375f8e72ccd1",
+      "robot_name": "ur5e_robot",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 6,
+      "joint_type_counts": {
+        "fixed": 3,
+        "revolute": 6
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/ur5e/ur5e_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/ur5e/ur5e_glb.urdf",
+      "size_bytes": 9310,
+      "sha256": "87fbff59308cda4f45ba6a53d116ecee9f0aee02261c823a79fe752c37c38011",
+      "robot_name": "ur5e_robot",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 6,
+      "joint_type_counts": {
+        "fixed": 3,
+        "revolute": 6
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/xarm7/xarm7.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/xarm7/xarm7.urdf",
+      "size_bytes": 7095,
+      "sha256": "b6df35f677dafa875c28a77de3ecfcae6ce08e682e4830b5791d31a66e732df2",
+      "robot_name": "xarm7",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7,
+        "fixed": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/arms/xarm7/xarm7_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/arms/xarm7/xarm7_glb.urdf",
+      "size_bytes": 7095,
+      "sha256": "c64a9e686d885fc024bb70ff069171fbd67698a2e5a30a97755581ff5ea9abb1",
+      "robot_name": "xarm7",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7,
+        "fixed": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/rm75_inspire/rm75_inspire_left_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/rm75_inspire/rm75_inspire_left_hand.urdf",
+      "size_bytes": 22689,
+      "sha256": "5a265504963590ed46fc3a6d9968f094ab0be84adcb619cdd1dc155e9b6b4bf1",
+      "robot_name": "rm75",
+      "link_count": 28,
+      "joint_count": 27,
+      "movable_joint_count": 19,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 19
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/rm75_inspire/rm75_inspire_right_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/rm75_inspire/rm75_inspire_right_hand.urdf",
+      "size_bytes": 22678,
+      "sha256": "b26b4ec912d4a1719d973b5f271fa5c1cdb249e16dcf558fdcaa333b2a7da506",
+      "robot_name": "rm75",
+      "link_count": 28,
+      "joint_count": 27,
+      "movable_joint_count": 19,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 19
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/ur5e_shadow/ur5e_shadow_right_hand_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/ur5e_shadow/ur5e_shadow_right_hand_glb.urdf",
+      "size_bytes": 37631,
+      "sha256": "ca5e838f22c438141c896546a828035153bc09f6cf5845943572a5d7eb4301b9",
+      "robot_name": "ur5e_shadow",
+      "link_count": 41,
+      "joint_count": 40,
+      "movable_joint_count": 30,
+      "joint_type_counts": {
+        "fixed": 10,
+        "revolute": 30
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_left_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_left_hand.urdf",
+      "size_bytes": 26301,
+      "sha256": "43927402bfd31e3cedb1ecaf5b652cb80ade0c33e6cf55fa7d89b4e986926a57",
+      "robot_name": "xarm7_ability_left",
+      "link_count": 26,
+      "joint_count": 25,
+      "movable_joint_count": 17,
+      "joint_type_counts": {
+        "revolute": 17,
+        "fixed": 8
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_left_hand_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_left_hand_glb.urdf",
+      "size_bytes": 26301,
+      "sha256": "a4df091928065c465026571d04a8f05f5965876b0a6ffa38299ab59a51d11d40",
+      "robot_name": "xarm7_ability_left",
+      "link_count": 26,
+      "joint_count": 25,
+      "movable_joint_count": 17,
+      "joint_type_counts": {
+        "revolute": 17,
+        "fixed": 8
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_right_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_right_hand.urdf",
+      "size_bytes": 26558,
+      "sha256": "4c6a1168d1a0985d7a15b05ee12d777596d467f67c196dd899e4957e7222e7db",
+      "robot_name": "xarm7_ability_right",
+      "link_count": 26,
+      "joint_count": 25,
+      "movable_joint_count": 17,
+      "joint_type_counts": {
+        "revolute": 17,
+        "fixed": 8
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_right_hand_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/assembly/xarm7_ability/xarm7_ability_right_hand_glb.urdf",
+      "size_bytes": 26558,
+      "sha256": "202e98be31d77e3b9c979cc20b9a966d03d1371de36ab2be9b01d0c1ea0e375a",
+      "robot_name": "xarm7_ability_right",
+      "link_count": 26,
+      "joint_count": 25,
+      "movable_joint_count": 17,
+      "joint_type_counts": {
+        "revolute": 17,
+        "fixed": 8
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_left.urdf",
+      "size_bytes": 18094,
+      "sha256": "bd54257c678bb95468a473518b63aabf50be90e5b1cbc791d22cb8cd043424c2",
+      "robot_name": "ability_hand",
+      "link_count": 18,
+      "joint_count": 17,
+      "movable_joint_count": 10,
+      "joint_type_counts": {
+        "fixed": 7,
+        "revolute": 10
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_left_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_left_glb.urdf",
+      "size_bytes": 18094,
+      "sha256": "57a5d405482c7fd543cc5390162bff3a00a537d6cf0cec270317739445a3f992",
+      "robot_name": "ability_hand",
+      "link_count": 18,
+      "joint_count": 17,
+      "movable_joint_count": 10,
+      "joint_type_counts": {
+        "fixed": 7,
+        "revolute": 10
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_right.urdf",
+      "size_bytes": 18377,
+      "sha256": "395bcf4963b5e05a0f6f5333c1a3537db4e24cefc4348e290424fb59120e3fb3",
+      "robot_name": "ability_hand",
+      "link_count": 18,
+      "joint_count": 17,
+      "movable_joint_count": 10,
+      "joint_type_counts": {
+        "fixed": 7,
+        "revolute": 10
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_right_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/ability_hand/ability_hand_right_glb.urdf",
+      "size_bytes": 18377,
+      "sha256": "bf7cb29b5a622a648d7887c0f5d60074ca00a3c9dc135502a8ace388e0d73b12",
+      "robot_name": "ability_hand",
+      "link_count": 18,
+      "joint_count": 17,
+      "movable_joint_count": 10,
+      "joint_type_counts": {
+        "fixed": 7,
+        "revolute": 10
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_left.urdf",
+      "size_bytes": 16521,
+      "sha256": "a36fbc3c2926b04f37a04425548d6c9af303cf112a8685854a7e0e96a6c9ab1b",
+      "robot_name": "allegro_left",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_left_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_left_glb.urdf",
+      "size_bytes": 16521,
+      "sha256": "862c6975bfae81bf2c433770f1e81f03f2bbadd23001d040633609ac0b6617fb",
+      "robot_name": "allegro_left",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_right.urdf",
+      "size_bytes": 16466,
+      "sha256": "b7574d9fea40364c348fc6b26385b41b0cec77746ad18e554cfc2aa93673a0f7",
+      "robot_name": "allegro_right",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_right_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/allegro_hand_right_glb.urdf",
+      "size_bytes": 16466,
+      "sha256": "9efbf7daa25f1d774929fe309b5b6935751251a40e3dc5b5fcbfc1196f0b153e",
+      "robot_name": "allegro_right",
+      "link_count": 23,
+      "joint_count": 22,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr.urdf",
+      "size_bytes": 25342,
+      "sha256": "effa52d8ae3dff4f4fa8fbcdeac91b94e619fa0aba290f3216bfd96660f5253b",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr_cylinder.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr_cylinder.urdf",
+      "size_bytes": 25021,
+      "sha256": "542d6c174551a336b09b2affd8a7b83ffe7b9d9a008c6a990ce4697ff4166a18",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr_glb.urdf",
+      "size_bytes": 25342,
+      "sha256": "2b0869bd55704c82cbdfc891b11b1254488b479f6a278d682f1f0a3d07fef1dd",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr_simple.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/allegro_hand/variation/allegro_hand_right_fsr_simple.urdf",
+      "size_bytes": 25252,
+      "sha256": "55e926b8e0741dfa9c7e3401db44320cb21599d297b5291f1979caf6f77b0f91",
+      "robot_name": "allegro_right",
+      "link_count": 39,
+      "joint_count": 38,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 22,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/barrett_hand/bhand_model.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/barrett_hand/bhand_model.urdf",
+      "size_bytes": 12697,
+      "sha256": "13cbfdb7715e54f4e10f9e1f2c7620db6c5f6b2b05adf9a16cdd795cda620fc1",
+      "robot_name": "bhand_model",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 8,
+      "joint_type_counts": {
+        "revolute": 8
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/barrett_hand/bhand_model_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/barrett_hand/bhand_model_glb.urdf",
+      "size_bytes": 12703,
+      "sha256": "5d6f3282a8489b1b812aa8fd1f2bbec26ba40c7006a1d230f9fc8c2e508e55c7",
+      "robot_name": "bhand_model",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 8,
+      "joint_type_counts": {
+        "revolute": 8
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/dclaw_gripper/dclaw_gripper.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/dclaw_gripper/dclaw_gripper.urdf",
+      "size_bytes": 14357,
+      "sha256": "308c40aa16d93e96fbec323ece532067813420050950f9f0dfdd09399e364054",
+      "robot_name": "dclaw_gripper",
+      "link_count": 14,
+      "joint_count": 13,
+      "movable_joint_count": 9,
+      "joint_type_counts": {
+        "fixed": 4,
+        "revolute": 9
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/dclaw_gripper/dclaw_gripper_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/dclaw_gripper/dclaw_gripper_glb.urdf",
+      "size_bytes": 14357,
+      "sha256": "5a7140f15a566bc9cf6327ab2f09e86f82df36f8b9f5c72fd1126d827585d611",
+      "robot_name": "dclaw_gripper",
+      "link_count": 14,
+      "joint_count": 13,
+      "movable_joint_count": 9,
+      "joint_type_counts": {
+        "fixed": 4,
+        "revolute": 9
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/inspire_hand/inspire_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/inspire_hand/inspire_hand_left.urdf",
+      "size_bytes": 14796,
+      "sha256": "c5f5dd2864b7bfb120991fafc31942b8b690a3bfa11b189a18488636f6939051",
+      "robot_name": "inspire_hand_left",
+      "link_count": 19,
+      "joint_count": 18,
+      "movable_joint_count": 12,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 12
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/inspire_hand/inspire_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/inspire_hand/inspire_hand_right.urdf",
+      "size_bytes": 14717,
+      "sha256": "bfc377800d1913a36d4bf4693ffce0003f8a2555bf2a803b9a02c1f24b055769",
+      "robot_name": "inspire_hand_right",
+      "link_count": 19,
+      "joint_count": 18,
+      "movable_joint_count": 12,
+      "joint_type_counts": {
+        "fixed": 6,
+        "revolute": 12
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_left.urdf",
+      "size_bytes": 24964,
+      "sha256": "08dc0cb86492b1f3cf4f43a5a66fbe08370fe28ee82fa1b6f62752ba6e02e538",
+      "robot_name": "leap_left",
+      "link_count": 22,
+      "joint_count": 21,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 5,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_left_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_left_glb.urdf",
+      "size_bytes": 24964,
+      "sha256": "21dd6fa53ac7eb0c65d24eea65939aca14d1df34d3bbcfafd8823b8a4aa6de42",
+      "robot_name": "leap_left",
+      "link_count": 22,
+      "joint_count": 21,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 5,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_right.urdf",
+      "size_bytes": 24927,
+      "sha256": "7170056b44553779af566a33a3f80fc44c431f739d85fff809e9a16ed4887f76",
+      "robot_name": "leap_right",
+      "link_count": 22,
+      "joint_count": 21,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 5,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_right_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/leap_hand/leap_hand_right_glb.urdf",
+      "size_bytes": 24927,
+      "sha256": "7289f7bde0b61a790ab04c2a5611058ee29664f26246e7395b0f9513fc263d0e",
+      "robot_name": "leap_right",
+      "link_count": 22,
+      "joint_count": 21,
+      "movable_joint_count": 16,
+      "joint_type_counts": {
+        "fixed": 5,
+        "revolute": 16
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/panda_gripper/panda_gripper_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/panda_gripper/panda_gripper_glb.urdf",
+      "size_bytes": 3743,
+      "sha256": "45ff745fe9476959f8d86bc5bf6e482a40302e4a007dff0f41d9f333b16f9ad8",
+      "robot_name": "panda_gripper",
+      "link_count": 4,
+      "joint_count": 3,
+      "movable_joint_count": 2,
+      "joint_type_counts": {
+        "fixed": 1,
+        "prismatic": 2
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_left.urdf",
+      "size_bytes": 17698,
+      "sha256": "21a319e5a15986c568c6015896a2408886a04490f9f91c72bf14f57c036e24a2",
+      "robot_name": "svh",
+      "link_count": 29,
+      "joint_count": 28,
+      "movable_joint_count": 20,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 20
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_left_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_left_glb.urdf",
+      "size_bytes": 17698,
+      "sha256": "32710c20db594677a2989fa7eabf384b191dbb00eec5f70facbb591411026e1b",
+      "robot_name": "svh",
+      "link_count": 29,
+      "joint_count": 28,
+      "movable_joint_count": 20,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 20
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_right.urdf",
+      "size_bytes": 17752,
+      "sha256": "149795d35925f9ddb35a4270407a5dc5f839f3d29f9d929c80484981637c046a",
+      "robot_name": "svh",
+      "link_count": 29,
+      "joint_count": 28,
+      "movable_joint_count": 20,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 20
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_right_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/schunk_hand/schunk_svh_hand_right_glb.urdf",
+      "size_bytes": 17752,
+      "sha256": "092d9c3de9a1151c4dc6c5affe582ba9eb4351e95687bd2bc06ecdc7e6427762",
+      "robot_name": "svh",
+      "link_count": 29,
+      "joint_count": 28,
+      "movable_joint_count": 20,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 20
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/bimanual.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/bimanual.urdf",
+      "size_bytes": 64648,
+      "sha256": "2c4118783b2e6a3ee9dfcf069ee628086bb2f6d23a790139b6304ff0d374813f",
+      "robot_name": "bimanual_shadowhand_motor",
+      "link_count": 65,
+      "joint_count": 64,
+      "movable_joint_count": 48,
+      "joint_type_counts": {
+        "fixed": 16,
+        "revolute": 48
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_left.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_left.urdf",
+      "size_bytes": 30723,
+      "sha256": "24988ac25c1d9136e0c18bed0d3d9d5d2745d7aa83df2b4a9ec0abf36be36d48",
+      "robot_name": "shadow_left",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 24,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 24
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_left_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_left_glb.urdf",
+      "size_bytes": 30723,
+      "sha256": "395964ced3760c6fee41a7538e95637b737a80202dfcf4801c73c1ed4dd1c8a7",
+      "robot_name": "shadow_left",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 24,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 24
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_right.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_right.urdf",
+      "size_bytes": 30600,
+      "sha256": "29a50063cced2fba81dfe3d208ba54499fc12635c9189d0822f7caa2771c36de",
+      "robot_name": "shadow_right",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 24,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 24
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_right_glb.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/assets/robots/hands/shadow_hand/shadow_hand_right_glb.urdf",
+      "size_bytes": 30600,
+      "sha256": "b6e107f6de692b981856fc0c77344716640326f924bca0d9552e61c202f71fcd",
+      "robot_name": "shadow_right",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 24,
+      "joint_type_counts": {
+        "fixed": 8,
+        "revolute": 24
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/dual_arm.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/dual_arm.urdf",
+      "size_bytes": 7470,
+      "sha256": "5134608e3cd0531604b332d5ab31c81bfd7b8c198ea3938f40966c1d3600bc9b",
+      "robot_name": "simple_7dof_robot",
+      "link_count": 15,
+      "joint_count": 14,
+      "movable_joint_count": 14,
+      "joint_type_counts": {
+        "revolute": 14
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_urdf.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_urdf.urdf",
+      "size_bytes": 74376,
+      "sha256": "860e427dca698069df903ac4b9eb0c61dcc16cbe3d35e3ed6336491240d79ba2",
+      "robot_name": "etri_dualarm_prototype_urdf",
+      "link_count": 93,
+      "joint_count": 88,
+      "movable_joint_count": 49,
+      "joint_type_counts": {
+        "fixed": 39,
+        "revolute": 40,
+        "continuous": 8,
+        "prismatic": 1
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/single_arm.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/single_arm.urdf",
+      "size_bytes": 3739,
+      "sha256": "f3d8e61257606d416e242fe4a08af37f9d6c8b00f2105f7f7b0e5c4dd1ec2ad5",
+      "robot_name": "simple_7dof_robot",
+      "link_count": 8,
+      "joint_count": 7,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/single_right_arm_waist.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/single_right_arm_waist.urdf",
+      "size_bytes": 4256,
+      "sha256": "55f89ce8229c8a3bb87189e5e96972cec95f617893beb925b411070f82d3f225",
+      "robot_name": "simple_7dof_robot",
+      "link_count": 9,
+      "joint_count": 8,
+      "movable_joint_count": 8,
+      "joint_type_counts": {
+        "prismatic": 1,
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/test_link_1_1.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/test_link_1_1.urdf",
+      "size_bytes": 3740,
+      "sha256": "1a21a0f3a44a602263f2bb47b871c59821a7a4e8336d812ca71cfaf19e5bc48a",
+      "robot_name": "simple_7dof_robot",
+      "link_count": 8,
+      "joint_count": 7,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/test_link_2_2.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/test_link_2_2.urdf",
+      "size_bytes": 3739,
+      "sha256": "f3d8e61257606d416e242fe4a08af37f9d6c8b00f2105f7f7b0e5c4dd1ec2ad5",
+      "robot_name": "simple_7dof_robot",
+      "link_count": 8,
+      "joint_count": 7,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/dualarm_prototype.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/dualarm_prototype.urdf",
+      "size_bytes": 8611,
+      "sha256": "4751f6164ec37b0f7e2d0ff327709a0b1eef999217c1910088f69af71a9bb045",
+      "robot_name": "etri_dualarm_prototype",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 3,
+      "joint_type_counts": {
+        "fixed": 6,
+        "prismatic": 1,
+        "revolute": 2
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/etri_dualarm_prototype.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/etri_dualarm_prototype.urdf",
+      "size_bytes": 89348,
+      "sha256": "e810c5f6ef9280cdf06a8cbb9572a25a7b180a76e794b232f95a908470b5e029",
+      "robot_name": "etri_dualarm_prototype",
+      "link_count": 80,
+      "joint_count": 79,
+      "movable_joint_count": 49,
+      "joint_type_counts": {
+        "fixed": 30,
+        "prismatic": 1,
+        "continuous": 8,
+        "revolute": 40
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/dualrobots.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/dualrobots.urdf",
+      "size_bytes": 30739,
+      "sha256": "b157758e332ed82f143704c4feeb134e1205f1525bf1d30894e14e244fc4868c",
+      "robot_name": "kinova_dualrobots",
+      "link_count": 21,
+      "joint_count": 22,
+      "movable_joint_count": 14,
+      "joint_type_counts": {
+        "fixed": 8,
+        "continuous": 8,
+        "revolute": 6
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm.urdf",
+      "size_bytes": 15133,
+      "sha256": "54842771f71662cbf589193b02f035983f8f622c7e7b77004a915ead51c6b723",
+      "robot_name": "kinova_arm",
+      "link_count": 11,
+      "joint_count": 10,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "fixed": 3,
+        "continuous": 4,
+        "revolute": 3
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+      "size_bytes": 15127,
+      "sha256": "43d13fc6ea247c4ef01f5c0a51d63a8a502001273d494d2ff97df817218ff362",
+      "robot_name": "kinova_arm",
+      "link_count": 11,
+      "joint_count": 10,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "fixed": 3,
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_left_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_left_hand.urdf",
+      "size_bytes": 40388,
+      "sha256": "27234ead83d83a9d56d90cbd7115dce03f7ca9affaed7e586f4e6d7c98e5891a",
+      "robot_name": "kinova_arm",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 23,
+      "joint_type_counts": {
+        "fixed": 9,
+        "continuous": 4,
+        "revolute": 19
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_right_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_right_hand.urdf",
+      "size_bytes": 40212,
+      "sha256": "423a5b1fc21c2887b05d38bca7eb4bb7caebc56a1f6d3fd9b96ac52a5ea7477d",
+      "robot_name": "kinova_arm",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 23,
+      "joint_type_counts": {
+        "fixed": 9,
+        "continuous": 4,
+        "revolute": 19
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/robots/gen3_2f85.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/robots/gen3_2f85.urdf",
+      "size_bytes": 29762,
+      "sha256": "95b0ec3b9f37890782e157ae001dac9f14048faa066dc2384a526a5eaab16a12",
+      "robot_name": "gen3_",
+      "link_count": 31,
+      "joint_count": 30,
+      "movable_joint_count": 13,
+      "joint_type_counts": {
+        "fixed": 17,
+        "continuous": 8,
+        "revolute": 5
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/robots/gen3_lite.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/etri/robots/gen3_lite.urdf",
+      "size_bytes": 17540,
+      "sha256": "29b853808a8d96e45b3c1ef8b96d73f2e3de4c8455e33922a639d1d63774ac99",
+      "robot_name": "gen3_lite",
+      "link_count": 15,
+      "joint_count": 14,
+      "movable_joint_count": 10,
+      "joint_type_counts": {
+        "fixed": 4,
+        "revolute": 10
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/dualarm_prototype.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/dualarm_prototype.urdf",
+      "size_bytes": 8611,
+      "sha256": "4751f6164ec37b0f7e2d0ff327709a0b1eef999217c1910088f69af71a9bb045",
+      "robot_name": "etri_dualarm_prototype",
+      "link_count": 10,
+      "joint_count": 9,
+      "movable_joint_count": 3,
+      "joint_type_counts": {
+        "fixed": 6,
+        "prismatic": 1,
+        "revolute": 2
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/etri_dualarm_prototype.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/etri_dualarm_prototype.urdf",
+      "size_bytes": 89348,
+      "sha256": "e810c5f6ef9280cdf06a8cbb9572a25a7b180a76e794b232f95a908470b5e029",
+      "robot_name": "etri_dualarm_prototype",
+      "link_count": 80,
+      "joint_count": 79,
+      "movable_joint_count": 49,
+      "joint_type_counts": {
+        "fixed": 30,
+        "prismatic": 1,
+        "continuous": 8,
+        "revolute": 40
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/dualrobots.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/dualrobots.urdf",
+      "size_bytes": 30739,
+      "sha256": "b157758e332ed82f143704c4feeb134e1205f1525bf1d30894e14e244fc4868c",
+      "robot_name": "kinova_dualrobots",
+      "link_count": 21,
+      "joint_count": 22,
+      "movable_joint_count": 14,
+      "joint_type_counts": {
+        "fixed": 8,
+        "continuous": 8,
+        "revolute": 6
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm.urdf",
+      "size_bytes": 15133,
+      "sha256": "54842771f71662cbf589193b02f035983f8f622c7e7b77004a915ead51c6b723",
+      "robot_name": "kinova_arm",
+      "link_count": 11,
+      "joint_count": 10,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "fixed": 3,
+        "continuous": 4,
+        "revolute": 3
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_ik.urdf",
+      "size_bytes": 15127,
+      "sha256": "43d13fc6ea247c4ef01f5c0a51d63a8a502001273d494d2ff97df817218ff362",
+      "robot_name": "kinova_arm",
+      "link_count": 11,
+      "joint_count": 10,
+      "movable_joint_count": 7,
+      "joint_type_counts": {
+        "fixed": 3,
+        "revolute": 7
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_left_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_left_hand.urdf",
+      "size_bytes": 40388,
+      "sha256": "27234ead83d83a9d56d90cbd7115dce03f7ca9affaed7e586f4e6d7c98e5891a",
+      "robot_name": "kinova_arm",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 23,
+      "joint_type_counts": {
+        "fixed": 9,
+        "continuous": 4,
+        "revolute": 19
+      }
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_right_hand.urdf",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/urdf/kinova_gen3_7dof/singlearm_with_right_hand.urdf",
+      "size_bytes": 40212,
+      "sha256": "423a5b1fc21c2887b05d38bca7eb4bb7caebc56a1f6d3fd9b96ac52a5ea7477d",
+      "robot_name": "kinova_arm",
+      "link_count": 33,
+      "joint_count": 32,
+      "movable_joint_count": 23,
+      "joint_type_counts": {
+        "fixed": 9,
+        "continuous": 4,
+        "revolute": 19
+      }
+    }
+  ],
+  "mesh_reference_count": 94,
+  "mesh_basename_match_count": 0,
+  "mesh_sha256_match_count": 0,
+  "mesh_mapping": [
+    {
+      "reference": "meshes/camera_bracket_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/camera_bracket_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/ewellix_lift_base_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/ewellix_lift_base_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/ewellix_lift_top2_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/ewellix_lift_top2_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/ewellix_lift_top_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/ewellix_lift_top_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/kinova_base_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/kinova_base_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_base_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_base_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_bracelet_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_bracelet_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_forearm_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_forearm_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_half_arm_1_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_half_arm_1_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_half_arm_2_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_half_arm_2_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_0_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_10_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_11_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_11_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_12_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_13_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_14_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_15_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_15_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_1_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_2_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_3_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_3_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_4_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_5_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_6_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_7_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_7_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_8_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_link_9_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_hand_palm_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_shoulder_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_shoulder_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_spherical_wrist_1_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_spherical_wrist_1_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_spherical_wrist_2_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/left_spherical_wrist_2_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/lift_base_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/lift_base_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/pan_horn_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/pan_horn_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/pan_motor_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/pan_motor_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/pan_struct_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/pan_struct_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_base_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_base_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_bracelet_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_bracelet_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_forearm_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_forearm_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_half_arm_1_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_half_arm_1_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_half_arm_2_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_half_arm_2_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_0_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_10_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_11_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_11_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_12_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_13_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_14_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_15_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_15_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_1_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_2_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_3_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_3_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_4_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_5_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_6_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_7_tip_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_7_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_8_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_link_9_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_hand_palm_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_shoulder_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_shoulder_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_spherical_wrist_1_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_spherical_wrist_1_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_spherical_wrist_2_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/right_spherical_wrist_2_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/tilt_horn_link_collisions.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    },
+    {
+      "reference": "meshes/tilt_horn_link_visuals_low.obj",
+      "basename_candidates": [],
+      "sha256_verified_repository_matches": [],
+      "identity_status": "missing"
+    }
+  ],
+  "all_reference_meshes_resolved_by_hash": false,
+  "usd_assets": [
+    {
+      "repository_relative_path": "teleop/assets/isaacsim/usd/default_environment.usd",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/isaacsim/usd/default_environment.usd",
+      "size_bytes": 7892,
+      "sha256": "394fa87bda9096bc80090e0a67bff8f5c283ff270332f6037391a5d64204fc60",
+      "format": "binary_usdc",
+      "embedded_kinematics_or_meshes_extracted": false
+    },
+    {
+      "repository_relative_path": "teleop/assets/isaacsim/usd/etri_dualarm_robot.usd",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/isaacsim/usd/etri_dualarm_robot.usd",
+      "size_bytes": 15170524,
+      "sha256": "831fe9072464f959ae3d7bd69f2ecb6f3b99349aced3043e0b828a622baa7e43",
+      "format": "binary_usdc",
+      "embedded_kinematics_or_meshes_extracted": false
+    },
+    {
+      "repository_relative_path": "teleop/assets/isaacsim/usd/etri_dualarm_ros2_ctr.usd",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/isaacsim/usd/etri_dualarm_ros2_ctr.usd",
+      "size_bytes": 837004,
+      "sha256": "cfff104eb386d97433040a1b87d468082867ab2a24593f7e9a322cf6d9bb6683",
+      "format": "binary_usdc",
+      "embedded_kinematics_or_meshes_extracted": false
+    },
+    {
+      "repository_relative_path": "teleop/assets/isaacsim/usd/rsd455.usd",
+      "workspace_relative_path": "etri-robot-hands-main/etri-robot-hands-main/teleop/assets/isaacsim/usd/rsd455.usd",
+      "size_bytes": 4453535,
+      "sha256": "04dc64fe2641cde2232b14f01423aafd2acb11efb844655e5cbdad6216e3b0a3",
+      "format": "binary_usdc",
+      "embedded_kinematics_or_meshes_extracted": false
+    }
+  ],
+  "selected_scene_repository_relative_path": "teleop/assets/isaacsim/usd/etri_dualarm_ros2_ctr.usd",
+  "selected_scene_exists": true,
+  "usd_geometry_inspection_status": "not_extracted_requires_usd_capable_environment",
+  "checkpoint_task_count": 0,
+  "checkpoint_task_names": [],
+  "checkpoint_weight_file_count": 0,
+  "checkpoint_weight_files": [],
+  "checkpoint_status": "no_weights_in_supplied_repository",
+  "source_joint_limit_configurations": [
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/etri_dualarm_prototype_description/config/joint_limits.yaml",
+      "settings": {
+        "joint_names": [
+          "$(arg prefix)joint_1",
+          "$(arg prefix)joint_2",
+          "$(arg prefix)joint_3",
+          "$(arg prefix)joint_4",
+          "$(arg prefix)joint_5",
+          "$(arg prefix)joint_6",
+          "$(arg prefix)joint_7"
+        ],
+        "maximum_velocities": [
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727
+        ],
+        "maximum_accelerations": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          10.0,
+          10.0,
+          10.0
+        ]
+      },
+      "scope": "repository_software_configuration_not_hardware_verified"
+    },
+    {
+      "repository_relative_path": "teleop/etri_arm_retargeting/etri/arms/gen3/7dof/config/joint_limits.yaml",
+      "settings": {
+        "joint_names": [
+          "$(arg prefix)joint_1",
+          "$(arg prefix)joint_2",
+          "$(arg prefix)joint_3",
+          "$(arg prefix)joint_4",
+          "$(arg prefix)joint_5",
+          "$(arg prefix)joint_6",
+          "$(arg prefix)joint_7"
+        ],
+        "maximum_velocities": [
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727,
+          0.8727
+        ],
+        "maximum_accelerations": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          10.0,
+          10.0,
+          10.0
+        ]
+      },
+      "scope": "repository_software_configuration_not_hardware_verified"
+    }
+  ],
+  "source_arm_pd_velocity_clamps": [
+    {
+      "repository_relative_path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/left_arm_pos_sender.py",
+      "max_velocity_deg_s": 50.0,
+      "max_velocity_rad_s": 0.8726646259971648,
+      "scope": "source_pd_command_clamp_not_hardware_limit"
+    },
+    {
+      "repository_relative_path": "teleop/ros2_pkgs/etri_kinova_pos_sender/etri_kinova_pos_sender/right_arm_pos_sender.py",
+      "max_velocity_deg_s": 50.0,
+      "max_velocity_rad_s": 0.8726646259971648,
+      "scope": "source_pd_command_clamp_not_hardware_limit"
+    }
+  ],
+  "source_ik_clip_bounds_rad": {
+    "repository_relative_path": "teleop/etri_arm_retargeting/kinova_arm_ik_solver/kinova_gen3_dual_arm_ik.py",
+    "settings": {
+      "joint_min": [
+        -6.283185307179586,
+        -2.41,
+        -3.15,
+        -2.66,
+        -6.283185307179586,
+        -2.23,
+        -6.283185307179586
+      ],
+      "joint_max": [
+        6.283185307179586,
+        2.41,
+        3.15,
+        2.66,
+        6.283185307179586,
+        2.23,
+        6.283185307179586
+      ]
+    },
+    "scope": "software_ik_search_clipping_not_hardware_limits"
+  },
+  "model_replacement_policy": "do_not_replace_reference_with_different_topology_prototype_or_uninspected_usd"
+}
