@@ -1,0 +1,11 @@
+# 작업 세트 정의 (원래 20261207_worksets_fig_12072045/d2ws.py 의 SETS 와 collect.py 의 SETS_DESC)
+# jobs: "<오류 기준 제출 시각 s>:<job 길이 ms>,..."  note: 세트 설명
+name: S1_S2
+source: experiments/20261207_worksets_fig_12072045
+sets:
+  S1:
+    jobs: -0.02:130,0.08:1200
+    note: a·b 차이용
+  S2:
+    jobs: -0.02:1500,0.08:1200
+    note: b·c 차이용

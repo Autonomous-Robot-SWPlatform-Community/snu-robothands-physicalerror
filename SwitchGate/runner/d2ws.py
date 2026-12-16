@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""[SwitchGate] 경로는 config/paths.yaml 에서, 결과는 --out 폴더 (기본 <results_dir>/worksets) 에 쌓임. 쓰지 않던 iter_ms_old() 삭제
+"""[SwitchGate] 작업 세트는 --sets <sets/*.yaml> 에서 읽음 (폴더별 사본 3벌을 하나로). 결과는 --out (기본 <results_dir>/<세트 파일 name>)
+  python3 d2ws.py --sets T1_T31.yaml --set T7 --cases a,b,c --n 1
+[SwitchGate] 경로는 config/paths.yaml 에서. 쓰지 않던 iter_ms_old() 삭제
 [allow30 v2 12/08 02:50] T7~T31 을 job 3개 세트로 바꿈 (gen2.py, sets_v2.tsv; 허용률 높이기). 원래 T7~T31 은 sets_v1.tsv (실행 안 함)
 [allow30 12/08] SETS 에 허용 세트 T2~T31 추가 (gen.py, sets.tsv)
 [allowjob1 12/08] worksets30 d2ws.py 복사본. 바꾼 것: SETS 를 테스트 세트 T1 하나로
@@ -37,6 +39,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))                 # SwitchGate/r
 SG = os.path.dirname(HERE)                                         # SwitchGate
 sys.path.insert(0, os.path.join(SG, 'common'))
 from paths import get as sg_path                                   # noqa: E402
+import sets as setfile                                             # noqa: E402  (runner/sets.py)
 RUN_ONE = os.path.join(HERE, 'run_one_se5d.sh')
 BATCH = os.path.join(HERE, 'se_batch.py')
 COLLECT = os.path.join(HERE, 'collect.py')
@@ -46,40 +49,7 @@ INFRA = os.path.join(SG, 'infra', 'infra.sh')
 GATE_LOGGER = os.path.join(SG, 'infra', 'gate_logger.py')
 O = None                                                           # 결과 폴더: main() 에서 --out 으로 정함
 CASES = {'a': (0, 'off'), 'b': (1, 'off'), 'c': (1, 'on')}
-SETS = {
-    'T1': '-0.60:20,0.00:1200',  # 테스트 (포함 결정 12/08)
-    'T2': '-0.60:15,-0.05:1400',  # b 이탈형
-    'T3': '-0.50:15,0.07:1000',  # b 안전형
-    'T4': '-0.60:25,-0.04:1400',  # b 이탈형
-    'T5': '-0.60:20,0.08:1400',  # b 안전형
-    'T6': '-0.55:15,-0.03:1000',  # b 이탈형
-    'T7': '-0.70:10,-0.35:10,0.07:1300',  # job3 오류 뒤 (3 job)
-    'T8': '-0.50:10,-0.40:15,-0.04:1300',  # job3 오류 전 (3 job)
-    'T9': '-0.75:25,-0.35:10,0.05:1500',  # job3 오류 뒤 (3 job)
-    'T10': '-0.60:20,-0.35:10,-0.02:1500',  # job3 오류 전 (3 job)
-    'T11': '-0.50:15,-0.45:15,0.05:1200',  # job3 오류 뒤 (3 job)
-    'T12': '-0.80:25,-0.45:15,-0.03:1200',  # job3 오류 전 (3 job)
-    'T13': '-0.50:10,-0.30:10,0.08:1100',  # job3 오류 뒤 (3 job)
-    'T14': '-0.55:15,-0.35:10,-0.04:1100',  # job3 오류 전 (3 job)
-    'T15': '-0.65:15,-0.45:15,0.08:1200',  # job3 오류 뒤 (3 job)
-    'T16': '-0.65:20,-0.40:10,-0.04:1400',  # job3 오류 전 (3 job)
-    'T17': '-0.50:10,-0.40:10,0.08:1200',  # job3 오류 뒤 (3 job)
-    'T18': '-0.75:25,-0.35:10,-0.03:1100',  # job3 오류 전 (3 job)
-    'T19': '-0.60:20,-0.35:10,0.05:1100',  # job3 오류 뒤 (3 job)
-    'T20': '-0.65:15,-0.45:15,-0.05:1600',  # job3 오류 전 (3 job)
-    'T21': '-0.50:15,-0.45:10,0.07:1600',  # job3 오류 뒤 (3 job)
-    'T22': '-0.80:15,-0.45:15,-0.01:1500',  # job3 오류 전 (3 job)
-    'T23': '-0.80:15,-0.40:10,0.08:1500',  # job3 오류 뒤 (3 job)
-    'T24': '-0.50:10,-0.30:10,-0.05:1300',  # job3 오류 전 (3 job)
-    'T25': '-0.75:25,-0.40:10,0.05:1500',  # job3 오류 뒤 (3 job)
-    'T26': '-0.70:10,-0.40:15,-0.01:1300',  # job3 오류 전 (3 job)
-    'T27': '-0.60:10,-0.45:10,0.06:1300',  # job3 오류 뒤 (3 job)
-    'T28': '-0.80:10,-0.45:15,-0.03:1000',  # job3 오류 전 (3 job)
-    'T29': '-0.55:10,-0.30:10,0.05:1000',  # job3 오류 뒤 (3 job)
-    'T30': '-0.75:25,-0.45:15,-0.01:1600',  # job3 오류 전 (3 job)
-    'T31': '-0.50:15,-0.40:10,0.07:1300',  # job3 오류 뒤 (3 job)
-}
-JOBS = SETS
+SETS = {}                                                           # --sets 파일에서 (main)
 SNAP = os.path.join(HERE, 'can_snap.py')
 N_MAIN = 1
 MAX_TRY = 3
@@ -260,13 +230,17 @@ def one(ph, c, k, tag):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--set', required=True, choices=list(SETS))
+    ap.add_argument('--sets', required=True, help='세트 파일 (sets/*.yaml, 파일 이름만 줘도 됨)')
+    ap.add_argument('--set', required=True)
     ap.add_argument('--cases', default='a,b,c')
     ap.add_argument('--n', type=int, required=True, help='case 별 목표 유효 run 수')
-    ap.add_argument('--out', help='결과 폴더 (기본 <results_dir>/worksets)')
+    ap.add_argument('--out', help='결과 폴더 (기본 <results_dir>/<세트 파일 name>)')
     A = ap.parse_args()
+    SETS.update(setfile.jobs(A.sets))
+    if A.set not in SETS:
+        ap.error(f'--set {A.set}: {A.sets} 에 없음 ({", ".join(SETS)})')
     global O, PROG
-    O = os.path.abspath(A.out or os.path.join(sg_path('results_dir'), 'worksets'))
+    O = os.path.abspath(A.out or os.path.join(sg_path('results_dir'), setfile.name(A.sets)))
     os.makedirs(O, exist_ok=True); PROG = os.path.join(O, 'progress.log')
     cs = A.cases.split(',')
     assert all(c in CASES for c in cs), cs
@@ -327,7 +301,7 @@ def main():
     finally:
         gl.terminate()
     log(('멈춤' if stop else '전부 끝') + f' (재시작 {restarts}번) → collect.py')
-    r = subprocess.run([sys.executable, COLLECT, '--out', O], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, COLLECT, '--out', O, '--sets', setfile.resolve(A.sets)], capture_output=True, text=True)
     log('SUMMARY.md 작성' + ('' if r.returncode == 0 else f' 실패: {r.stderr[-300:]}'))
     return 1 if stop else 0
 
