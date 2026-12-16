@@ -1,0 +1,25 @@
+{
+  "act_inference": {
+    "mode": "architecture_only",
+    "device": "cuda",
+    "gpu_id": 0,
+    "dtype": "float32",
+    "state_dim": 50,
+    "action_dim": 51,
+    "num_queries": 100,
+    "hidden_dim": 512,
+    "dim_feedforward": 3200,
+    "enc_layers": 5,
+    "dec_layers": 8,
+    "nheads": 8,
+    "latent_dim": 32,
+    "backbone": "resnet18",
+    "camera_names": [
+      "head_camera"
+    ],
+    "image_height": 480,
+    "image_width": 640,
+    "warmup_iterations": 2,
+    "seed": 0
+  }
+}
