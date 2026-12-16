@@ -27,4 +27,7 @@ setup(
     maintainer_email='maintainer@example.com',
     description='Serial admission policy and replaceable GPU executor.',
     license='Apache-2.0 AND MIT',
+    entry_points={'console_scripts': [
+        'resource_admission_gate = resource_admission_gate.node:main',
+    ]},
 )
