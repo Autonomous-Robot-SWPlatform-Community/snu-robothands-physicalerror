@@ -1,0 +1,37 @@
+# Topic message definition
+real_robot: False
+hand_type: v4  # v4 or v5
+
+sim:
+  mode: 'sim'
+  image: '/head_camera/color/image_raw_noisy'
+  state: '/joint_states'
+  action: '/ai/joint_command'
+  action_names: ["ewellix_lift_top_joint", "pan_joint", "tilt_joint",
+                 "left_joint_1", "left_joint_2", "left_joint_3", "left_joint_4", "left_joint_5", "left_joint_6", "left_joint_7",
+                 "right_joint_1", "right_joint_2", "right_joint_3", "right_joint_4", "right_joint_5", "right_joint_6", "right_joint_7",
+                 "left_hand_joint_0", "left_hand_joint_1", "left_hand_joint_2", "left_hand_joint_3",
+                 "left_hand_joint_4", "left_hand_joint_5", "left_hand_joint_6", "left_hand_joint_7",
+                 "left_hand_joint_8", "left_hand_joint_9", "left_hand_joint_10", "left_hand_joint_11",
+                 "left_hand_joint_12", "left_hand_joint_13", "left_hand_joint_14", "left_hand_joint_15",
+                 "right_hand_joint_0", "right_hand_joint_1", "right_hand_joint_2", "right_hand_joint_3",
+                 "right_hand_joint_4", "right_hand_joint_5", "right_hand_joint_6", "right_hand_joint_7",
+                 "right_hand_joint_8", "right_hand_joint_9", "right_hand_joint_10", "right_hand_joint_11",
+                 "right_hand_joint_12", "right_hand_joint_13", "right_hand_joint_14", "right_hand_joint_15"]
+
+real:
+  mode: 'real'
+  image: '/head_camera/D455/color/image_raw'
+  state: '/joint_states'
+  action: '/ai/joint_command'
+  action_names: [ "liftkit_extension", "head_pan_joint", "head_tilt_joint",
+                  "left_arm_joint_1", "left_arm_joint_2", "left_arm_joint_3", "left_arm_joint_4", "left_arm_joint_5", "left_arm_joint_6", "left_arm_joint_7",
+                  "right_arm_joint_1", "right_arm_joint_2", "right_arm_joint_3", "right_arm_joint_4", "right_arm_joint_5", "right_arm_joint_6", "right_arm_joint_7",
+                  "left_hand_joint_0", "left_hand_joint_1", "left_hand_joint_2", "left_hand_joint_3",
+                  "left_hand_joint_4", "left_hand_joint_5", "left_hand_joint_6", "left_hand_joint_7",
+                  "left_hand_joint_8", "left_hand_joint_9", "left_hand_joint_10", "left_hand_joint_11",
+                  "left_hand_joint_12", "left_hand_joint_13", "left_hand_joint_14", "left_hand_joint_15",
+                  "right_hand_joint_0", "right_hand_joint_1", "right_hand_joint_2", "right_hand_joint_3",
+                  "right_hand_joint_4", "right_hand_joint_5", "right_hand_joint_6", "right_hand_joint_7",
+                  "right_hand_joint_8", "right_hand_joint_9", "right_hand_joint_10", "right_hand_joint_11",
+                  "right_hand_joint_12", "right_hand_joint_13", "right_hand_joint_14", "right_hand_joint_15" ]
