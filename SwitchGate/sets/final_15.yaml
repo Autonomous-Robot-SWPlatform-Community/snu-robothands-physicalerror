@@ -1,0 +1,34 @@
+# 최종 그림용 15세트 선택 (2026-12-08 2차). analysis/build_final.py 가 읽음
+# - b 가 이탈 안 한 세트 전부: S1 (r1, 3회 모두 b 안전 → 1회분), S3, S4, S8, S9, T1
+# - b 가 이탈한 세트는 c 허용 많은 순으로 채워 15개: T7~T12 (허용 2) + T2, T4, T6 (허용 1)
+# - 뺀 것: S2 S5 S6 S7 S10 S11 (c 허용 0), T5 (job 2 판정 안 함), T3 (사용자 선택), T13 (a 만)
+name: final_15
+sources:            # folder = <results_dir> 아래 실험 폴더, sets_file = 그 폴더 세트 정의 (sets/), rep = 쓸 반복 번호
+  - folder: 20261207_worksets_fig_12072045
+    sets_file: S1_S2.yaml
+    rep: '1'
+    sets: [S1]
+  - folder: 20261207_worksets_div
+    sets_file: S3_S11.yaml
+    rep: '1'
+    sets: [S3, S4, S8, S9]
+  - folder: 20261208_allowjob1
+    sets_file: T1_T31.yaml
+    rep: '1'
+    sets: [T1, T2, T4, T6, T7, T8, T9, T10, T11, T12]
+kind:               # RESULT.md 의 세트 종류
+  S1: 기존 (짧은 job 1)
+  S3: 기존 다양화
+  S4: 기존 다양화
+  S8: 기존 다양화
+  S9: 기존 다양화
+  T1: 허용 세트 (job 2개)
+  T2: 허용 세트 (job 2개)
+  T4: 허용 세트 (job 2개)
+  T6: 허용 세트 (job 2개)
+  T7: 허용 세트 (job 3개)
+  T8: 허용 세트 (job 3개)
+  T9: 허용 세트 (job 3개)
+  T10: 허용 세트 (job 3개)
+  T11: 허용 세트 (job 3개)
+  T12: 허용 세트 (job 3개)
